@@ -1,5 +1,5 @@
 import Langlands.Correspondence.FullCorrespondenceProof
-import LLCGLFormulation
+import LLCGLDirect
 
 /-!
 This is a consumer of the extracted theorem. The second type repeats the outer
@@ -26,6 +26,13 @@ theorem automorphicToWD (p : ℕ) [Fact p.Prime] (F : PadicField.{uF} p) :
     ∃! r : RecFamily.{uF,uP,uA} F, Conditions F (fromRec F r) :=
   (change_direction F).mp (fullCorrespondenceStatement.{uF,uP,uA} p F)
 
+/-- The correspondence with rank-one, pair, twist, center and dual comparisons
+written directly for automorphic inputs. -/
+theorem harrisTaylor (p : ℕ) [Fact p.Prime] (F : PadicField.{uF} p) :
+    ∃! R : RecFamily.{uF,uP,uA} F, DirectConditions F R :=
+  (direct_formulation F).mp (fullCorrespondenceStatement.{uF,uP,uA} p F)
+
+#print axioms LLCGLAudit.harrisTaylor
 #print axioms Langlands.Correspondence.FullCorrespondenceStatement
 #print axioms Langlands.Correspondence.supercuspidalCorrespondence
 #print axioms Langlands.Correspondence.fullCorrespondenceStatement

@@ -61,6 +61,10 @@ name = "LLCGLFormulation"
 globs = ["LLCGLFormulation"]
 
 [[lean_lib]]
+name = "LLCGLDirect"
+globs = ["LLCGLDirect"]
+
+[[lean_lib]]
 name = "LLCGLCheck"
 globs = ["LLCGLCheck"]
 

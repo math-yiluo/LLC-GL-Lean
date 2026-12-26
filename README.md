@@ -10,7 +10,7 @@ A source extraction of the statement and proof in [Langlands Library](https://gi
 | [FullCorrespondenceProof.lean](Langlands/Correspondence/FullCorrespondenceProof.lean#L21) | The closed proof, `Langlands.Correspondence.fullCorrespondenceStatement`. |
 | [Supercuspidal proof](Langlands/Correspondence/SupercuspidalCorrespondenceProof.lean#L31) · [Extension and uniqueness](Langlands/Correspondence/FullCorrespondenceReduction.lean#L87) | Follow the two inputs to the final proof. |
 | [Semantic audit](SEMANTICS.md) · [Statement index](audit/statement-index.md) | Compare the assertion with the original literature and trace the definitions. |
-| [LLCGLFormulation.lean](LLCGLFormulation.lean) · [LLCGLCheck.lean](LLCGLCheck.lean) | Inspect the expanded clauses, the change of direction and applications of the extracted proof. |
+| [LLCGLDirect.lean](LLCGLDirect.lean) · [LLCGLFormulation.lean](LLCGLFormulation.lean) · [LLCGLCheck.lean](LLCGLCheck.lean) | Read the five conditions for automorphic inputs, the equivalence with the original formulation and its application to the proof. |
 | [Verification record](VERIFICATION.md) | Check the exact scope of source builds, kernel replays, transitive axioms and upstream placeholders. |
 
 ## Contents
@@ -21,7 +21,7 @@ The [module graph](audit/module-graph.tsv) records each module, which part first
 
 ## Reproduction
 
-Use a Linux filesystem with long path support, the [pinned Lean toolchain](lean-toolchain), Git, Bash and Python 3.10 or newer. A cold build is large. The first command verifies source integrity and derives the import closure with Lean. The second builds the consumer from the locked project, prints its axioms and replays the three named modules. The last command rebuilds the declaration lists, compares them to the recorded results and runs the empty-environment replay.
+Use a Linux filesystem with long path support, the [pinned Lean toolchain](lean-toolchain), Git, Bash and Python 3.10 or newer. A cold build is large. The first command verifies source integrity and derives the import closure with Lean. The second builds the consumer from the locked project, prints its axioms and replays the four named modules. The last command rebuilds the declaration lists, compares them to the recorded results and runs the empty-environment replay.
 
 ```sh
 python3 scripts/verify.py
@@ -29,4 +29,4 @@ LEAN_NUM_THREADS=2 bash scripts/check.sh
 REPLAY_ALL=1 bash scripts/trace.sh
 ```
 
-For a first look one can instead run `lake exe cache get` and `lake build Langlands.Correspondence.FullSpecification`. Only 184 local modules are needed for the proposition. Do not use `lake update` to change the recorded versions. The original [license and attribution material](licenses) is preserved, as is the [Weil license](external/weil-conjectures/LICENSE). The extraction makes no new licensing claim over the upstream works.
+For a first look one can instead run `lake exe cache get` and `lake build LLCGLDirect`. This comparison uses just the 184 library modules of the proposition and two small audit modules. To read the proposition in isolation, build `Langlands.Correspondence.FullSpecification`. Do not use `lake update` to change the recorded versions. The original [license and attribution material](licenses) is preserved, as is the [Weil license](external/weil-conjectures/LICENSE). The extraction makes no new licensing claim over the upstream works.

@@ -7,7 +7,7 @@ python3 scripts/verify.py
 lake exe cache get
 lake build LLCGLCheck
 lake env lean LLCGLCheck.lean
-for m in Langlands.Correspondence.FullCorrespondenceProof LLCGLFormulation LLCGLCheck; do
+for m in Langlands.Correspondence.FullCorrespondenceProof LLCGLFormulation LLCGLDirect LLCGLCheck; do
   lake env leanchecker -v "$m"
 done
 if [[ "${TRACE_TERMS:-0}" == 1 ]]; then

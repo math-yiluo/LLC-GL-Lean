@@ -1,0 +1,10 @@
+'LLCGLAudit.direct_formulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LLCGLDirect
+'LLCGLAudit.harrisTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.FullCorrespondenceStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.supercuspidalCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.fullCorrespondenceStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LLCGLAudit.expandedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LLCGLAudit.automorphicToWD' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LLCGLCheck
+The direct formulation and its application passed.
