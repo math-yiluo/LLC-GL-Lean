@@ -1,0 +1,9 @@
+2026-12-26T12:20:15.476221+00:00 elaborate Langlands.Correspondence.SupercuspidalCorrespondenceProof
+2026-12-26T12:22:26.630598+00:00 elaborate Langlands.Correspondence.FullCorrespondenceReduction
+2026-12-26T12:22:35.871313+00:00 elaborate Langlands.Correspondence.FullCorrespondenceProof
+2026-12-26T12:23:23.646009+00:00 elaborate LLCGLCheck
+'Langlands.Correspondence.FullCorrespondenceStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.supercuspidalCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.fullCorrespondenceStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LLCGLAudit.expandedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-26T12:23:59.405147+00:00 CHECK END

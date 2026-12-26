@@ -1,0 +1,4 @@
+Langlands/HarmonicAnalysis/Conductor.lean:5:0: warning: 
+'Mathlib.Data.Int.LeastGreatest' has been deprecated: please replace this import by
+
+import Mathlib.Order.Int.LeastGreatest

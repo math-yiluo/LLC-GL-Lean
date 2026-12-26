@@ -1,0 +1,10 @@
+'LLCGLAudit.change_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.FullCorrespondenceStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.supercuspidalCorrespondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Langlands.Correspondence.fullCorrespondenceStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LLCGLAudit.expandedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LLCGLAudit.automorphicToWD' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LLCGLFormulation
+replaying LLCGLCheck
+replaying Langlands.Correspondence.FullCorrespondenceProof
+Lake consumer and all three named replays succeeded.

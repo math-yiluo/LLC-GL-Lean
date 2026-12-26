@@ -1,0 +1,16 @@
+starting Sat Dec 26 12:24:03 2026
+loaded 80650 modules
+Langlands.Correspondence.FullCorrespondenceStatement: 56075 declarations in 1964 modules, 0 unsafe/partial, axioms [Quot.sound, Classical.choice, propext]
+traversed 100000
+traversed 200000
+traversed 300000
+traversed 400000
+traversed 500000
+traversed 600000
+traversed 700000
+traversed 800000
+traversed 900000
+traversed 1000000
+traversed 1100000
+Langlands.Correspondence.fullCorrespondenceStatement: 1114432 declarations in 64934 modules, 0 unsafe/partial, axioms [Quot.sound, Classical.choice, propext]
+exit 0 elapsed end Sat Dec 26 12:30:30 2026 rss KiB 37741592

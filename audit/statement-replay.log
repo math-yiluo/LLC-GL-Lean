@@ -1,0 +1,3 @@
+loaded 5483 modules
+Langlands.Correspondence.FullCorrespondenceStatement: 56075 declarations in 1964 modules, 0 unsafe/partial, axioms [Quot.sound, Classical.choice, propext]
+Statement dependency replay accepted in an empty kernel environment

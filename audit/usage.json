@@ -1,0 +1,61 @@
+{
+  "statement": {
+    "modules": 1964,
+    "kinds": {
+      "definition": 11923,
+      "inductive": 1044,
+      "constructor": 1145,
+      "theorem": 41702,
+      "recursor": 213,
+      "quotient": 4,
+      "axiom": 3,
+      "opaque": 41
+    },
+    "total": 56075,
+    "by_package": {
+      "Langlands": 133,
+      "Mathlib": 1680,
+      "Init": 139,
+      "Batteries": 11,
+      "Aesop": 1
+    },
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "proof": {
+    "modules": 64934,
+    "kinds": {
+      "theorem": 919228,
+      "definition": 182505,
+      "inductive": 5619,
+      "constructor": 6020,
+      "recursor": 937,
+      "quotient": 4,
+      "axiom": 3,
+      "opaque": 116
+    },
+    "total": 1114432,
+    "by_package": {
+      "Langlands": 40327,
+      "Mathlib": 5487,
+      "Init": 156,
+      "Batteries": 13,
+      "Aesop": 1,
+      "Std": 3,
+      "Nyll": 836,
+      "WeilConjectures": 12799,
+      "Weil": 1,
+      "StacksFrontier": 5117,
+      "StacksCore": 39,
+      "FontaineWintenberger": 155
+    },
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}
