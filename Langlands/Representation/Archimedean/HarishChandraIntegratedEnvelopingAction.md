@@ -1,0 +1,7 @@
+# Integration and the enveloping algebra actions
+
+For a real tangent direction \(X\), consider the one-parameter subgroup with initial velocity \(X\). Left invariance of the measure writes the orbit of \(\pi(f)v\) along this subgroup as the integral of the left translates of \(f\) times \(\pi(x)v\). The derivative of the translated test is the translate of `leftRegularDirectionalValue`. On a compact time interval these derivatives are supported in a common compact set. Their norms are bounded there by continuity of the test derivative and continuity of the orbit map. Differentiating the integral at zero gives `integratedManifoldTestAction_leftRegularTestDerivative` for a jointly continuous Hilbert action.
+
+`smoothIntegratedManifoldTestActionLinear` evaluates the integrated operator at a fixed vector, linearly in the test. The differential identity extends from real tangent directions to the complex enveloping algebra by its scalar, sum and product laws. The resulting `smoothIntegratedManifoldTestAction_enveloping_apply` gives the intertwining identity for this map. The irreducible unitary case is `smoothIntegratedAction_enveloping_apply`.
+
+An adjoint-invariant enveloping element acts by a scalar on the smooth vectors of an irreducible unitary representation. The intertwining identity gives the same scalar factor on the integrated operator for the differentiated test. If every integrated test is trace class, taking operator traces proves `IntegratedCharacterEigenStatement`.
