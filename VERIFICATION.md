@@ -18,6 +18,12 @@ Run on Gorilla on 26 December 2026 in an isolated directory with Lean 4.35.0, co
 
 The two approaches agree on the exact axiom set of the main theorem and statement. It is `propext`, `Classical.choice`, `Quot.sound`. The traversal found no `sorryAx`, no other axiom and no unsafe or partial constant in the reachable graph. These are checks of formal dependencies. The route from Lean definitions to the conventional mathematical reading is examined separately in [SEMANTICS.md](SEMANTICS.md).
 
+## A replay ordering issue
+
+The first full run stopped after 265,546 declarations. The kernel could not find a private simplification lemma used in `CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms`. Both [CommSq](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Abelian/CommSq.lean#L43) and [Monomorphisms](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Abelian/Monomorphisms.lean#L26) supply a theorem with that name. The module index of the public name points to the former, but Lean selected a proof that refers to the latter's private lemma. The inventory already included both names.
+
+A [regression run](audit/replay-regression.log) imported just those two Mathlib modules and selected the 5,458 declarations reachable from the instance. For this diagnostic the batch boundary was forced immediately after `CommSq`, and the target check required a theorem under the instance's name. The original module ordering reproduced the missing constant. Recursively including all references of the selected proof before closing the batch passed the same test. The production replay still checks the named LLC theorem and its type. No upstream declaration, proof, source pin or allowed axiom was changed.
+
 ## Import versus constant dependencies
 
 | Scope | Local source modules | Loaded modules including packages | Modules used by constants | Reachable declarations |

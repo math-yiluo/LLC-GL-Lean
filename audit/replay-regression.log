@@ -1,0 +1,14 @@
+loaded 2639 modules
+CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms: 5458 declarations in 220 modules, 0 unsafe/partial, axioms [Quot.sound, Classical.choice, propext]
+Statement dependency replay accepted in an empty kernel environment
+Mathlib.CategoryTheory.Abelian.CommSq	theorem	CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms
+Mathlib.CategoryTheory.Abelian.Monomorphisms	theorem	_private.Mathlib.CategoryTheory.Abelian.Monomorphisms.0.CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms._simp_1
+2637:Mathlib.CategoryTheory.Abelian.CommSq
+2638:Mathlib.CategoryTheory.Abelian.Monomorphisms
+loaded 2639 modules, selecting 5458 declarations
+uncaught exception: while replaying declaration 'CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms':
+(kernel) unknown constant '_private.Mathlib.CategoryTheory.Abelian.Monomorphisms.0.CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms._simp_1'
+loaded 2639 modules, selecting 5458 declarations
+checked 5458 / 5458 through Mathlib.CategoryTheory.Abelian.CommSq
+PASS: CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms, 5458 declarations, axioms [Quot.sound, Classical.choice, propext]
+Duplicate-declaration regression passed
