@@ -1,0 +1,17 @@
+state.raw: OK
+state.regions: OK
+imports 80650
+Matched 93213/93213 source regions
+Rebased 15335342 immutable nodes, 6300030 region references
+compared 100000
+compared 200000
+compared 300000
+compared 400000
+compared 500000
+compared 600000
+compared 700000
+compared 800000
+compared 900000
+compared 1000000
+recovered 1064138 generated alpha-only 0 missing 0 axioms [Quot.sound, Classical.choice, propext]
+PASS frozen map validation

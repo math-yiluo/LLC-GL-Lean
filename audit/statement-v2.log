@@ -1,0 +1,445 @@
+Restored and compared 2 original theorem records
+Rejected wrong type as expected: while replaying declaration 'ReplayTest.next':
+(kernel) declaration type mismatch, 'ReplayTest.next' has type
+  Prop
+but it is expected to have type
+  True
+Rejected missing proof as expected: while replaying declaration 'ReplayTest.next':
+(kernel) unknown constant 'ReplayTest.doesNotExist'
+PASS control and both negative tests
+begin 56053-56075 through Langlands.Correspondence.FullSpecification
+loaded 5483 modules, selecting 56075 declarations
+begin 1-693 through Init.Prelude
+checked 693 / 56075 through Init.Prelude
+begin 694-1096 through Init.Core
+checked 1096 / 56075 through Init.Core
+begin 1097-1596 through Init.Data.Nat.Basic
+checked 1596 / 56075 through Init.Data.Nat.Basic
+begin 1597-1898 through Init.Data.List.Basic
+checked 1898 / 56075 through Init.Data.List.Basic
+begin 1899-2159 through Init.GetElem
+checked 2159 / 56075 through Init.GetElem
+begin 2160-2402 through Init.Classical
+checked 2402 / 56075 through Init.Classical
+begin 2403-2666 through Init.Data.Nat.Internal.Linear
+checked 2666 / 56075 through Init.Data.Nat.Internal.Linear
+begin 2667-2899 through Init.Data.Order.Classes
+checked 2899 / 56075 through Init.Data.Order.Classes
+begin 2900-3209 through Init.Data.Int.Order
+checked 3209 / 56075 through Init.Data.Int.Order
+begin 3210-3443 through Init.Omega.IntList
+checked 3443 / 56075 through Init.Omega.IntList
+begin 3444-3771 through Init.Data.Nat.Lemmas
+checked 3771 / 56075 through Init.Data.Nat.Lemmas
+begin 3772-4136 through Init.Data.Fin.Lemmas
+checked 4136 / 56075 through Init.Data.Fin.Lemmas
+begin 4137-4425 through Init.Data.List.Lemmas
+checked 4425 / 56075 through Init.Data.List.Lemmas
+begin 4426-4660 through Init.Data.List.Zip
+checked 4660 / 56075 through Init.Data.List.Zip
+begin 4661-4947 through Init.Data.AC
+checked 4947 / 56075 through Init.Data.AC
+begin 4948-5206 through Init.Data.List.Pairwise
+checked 5206 / 56075 through Init.Data.List.Pairwise
+begin 5207-5553 through Init.Data.Rat.Lemmas
+checked 5553 / 56075 through Init.Data.Rat.Lemmas
+begin 5554-5788 through Init.Grind.Norm
+checked 5788 / 56075 through Init.Grind.Norm
+begin 5789-6025 through Init.Grind.Ordered.Module
+checked 6025 / 56075 through Init.Grind.Ordered.Module
+begin 6026-6614 through Init.Grind.Ring.CommSolver
+checked 6614 / 56075 through Init.Grind.Ring.CommSolver
+begin 6615-6836 through Init.Grind.AC
+checked 6836 / 56075 through Init.Grind.AC
+begin 6837-7067 through Init.Data.Sum.Basic
+checked 7067 / 56075 through Init.Data.Sum.Basic
+begin 7068-7459 through Mathlib.Algebra.Group.Monoid
+checked 7459 / 56075 through Mathlib.Algebra.Group.Monoid
+begin 7460-7690 through Mathlib.Algebra.Notation.Defs
+checked 7690 / 56075 through Mathlib.Algebra.Notation.Defs
+begin 7691-7926 through Mathlib.Data.Set.Defs
+checked 7926 / 56075 through Mathlib.Data.Set.Defs
+begin 7927-8160 through Mathlib.Basic.FunLike.Basic
+checked 8160 / 56075 through Mathlib.Basic.FunLike.Basic
+begin 8161-8400 through Mathlib.Algebra.Group.Hom.Defs
+checked 8400 / 56075 through Mathlib.Algebra.Group.Hom.Defs
+begin 8401-8669 through Mathlib.Logic.Equiv.Defs
+checked 8669 / 56075 through Mathlib.Logic.Equiv.Defs
+begin 8670-9000 through Mathlib.Algebra.Group.Basic
+checked 9000 / 56075 through Mathlib.Algebra.Group.Basic
+begin 9001-9307 through Mathlib.Logic.Equiv.Basic
+checked 9307 / 56075 through Mathlib.Logic.Equiv.Basic
+begin 9308-9572 through Mathlib.Algebra.Opposites
+checked 9572 / 56075 through Mathlib.Algebra.Opposites
+begin 9573-9807 through Mathlib.Order.Defs.PartialOrder
+checked 9807 / 56075 through Mathlib.Order.Defs.PartialOrder
+begin 9808-10106 through Mathlib.Order.Basic
+checked 10106 / 56075 through Mathlib.Order.Basic
+begin 10107-10374 through Mathlib.Order.Defs.Lattice
+checked 10374 / 56075 through Mathlib.Order.Defs.Lattice
+begin 10375-10605 through Mathlib.Order.RelClasses
+checked 10605 / 56075 through Mathlib.Order.RelClasses
+begin 10606-10976 through Mathlib.Data.Set.Basic
+checked 10976 / 56075 through Mathlib.Data.Set.Basic
+begin 10977-11196 through Mathlib.Logic.OpClass
+checked 11196 / 56075 through Mathlib.Logic.OpClass
+begin 11197-11461 through Mathlib.Order.GaloisConnection.Defs
+checked 11461 / 56075 through Mathlib.Order.GaloisConnection.Defs
+begin 11462-11705 through Mathlib.Order.BooleanAlgebra.Basic
+checked 11705 / 56075 through Mathlib.Order.BooleanAlgebra.Basic
+begin 11706-11946 through Mathlib.Data.Set.Image
+checked 11946 / 56075 through Mathlib.Data.Set.Image
+begin 11947-12246 through Mathlib.Order.RelIso.Basic
+checked 12246 / 56075 through Mathlib.Order.RelIso.Basic
+begin 12247-12546 through Mathlib.Data.Multiset.ZeroCons
+checked 12546 / 56075 through Mathlib.Data.Multiset.ZeroCons
+begin 12547-12771 through Mathlib.Data.List.Lattice
+checked 12771 / 56075 through Mathlib.Data.List.Lattice
+begin 12772-13015 through Mathlib.Data.Multiset.FinsetOps
+checked 13015 / 56075 through Mathlib.Data.Multiset.FinsetOps
+begin 13016-13243 through Mathlib.Data.Finset.Lattice.Basic
+checked 13243 / 56075 through Mathlib.Data.Finset.Lattice.Basic
+begin 13244-13467 through Mathlib.Data.Finset.Lattice.Lemmas
+checked 13467 / 56075 through Mathlib.Data.Finset.Lattice.Lemmas
+begin 13468-13697 through Mathlib.Algebra.Group.Int.Defs
+checked 13697 / 56075 through Mathlib.Algebra.Group.Int.Defs
+begin 13698-13951 through Mathlib.Algebra.Group.Units.Defs
+checked 13951 / 56075 through Mathlib.Algebra.Group.Units.Defs
+begin 13952-14234 through Mathlib.Algebra.Group.Prod
+checked 14234 / 56075 through Mathlib.Algebra.Group.Prod
+begin 14235-14471 through Mathlib.Algebra.Order.Monoid.Unbundled.Basic
+checked 14471 / 56075 through Mathlib.Algebra.Order.Monoid.Unbundled.Basic
+begin 14472-14732 through Mathlib.Data.Finset.Card
+checked 14732 / 56075 through Mathlib.Data.Finset.Card
+begin 14733-14967 through Mathlib.Data.Fin.SuccPred
+checked 14967 / 56075 through Mathlib.Data.Fin.SuccPred
+begin 14968-15249 through Mathlib.Data.Set.Finite.Basic
+checked 15249 / 56075 through Mathlib.Data.Set.Finite.Basic
+begin 15250-15571 through Mathlib.Order.Interval.Set.Basic
+checked 15571 / 56075 through Mathlib.Order.Interval.Set.Basic
+begin 15572-15803 through Mathlib.Algebra.GroupWithZero.Basic
+checked 15803 / 56075 through Mathlib.Algebra.GroupWithZero.Basic
+begin 15804-16089 through Mathlib.Order.Bounds.Basic
+checked 16089 / 56075 through Mathlib.Order.Bounds.Basic
+begin 16090-16410 through Mathlib.Order.CompleteLattice.Basic
+checked 16410 / 56075 through Mathlib.Order.CompleteLattice.Basic
+begin 16411-16666 through Mathlib.Order.WithBot
+checked 16666 / 56075 through Mathlib.Order.WithBot
+begin 16667-16942 through Mathlib.Data.Set.Lattice.Indexed
+checked 16942 / 56075 through Mathlib.Data.Set.Lattice.Indexed
+begin 16943-17326 through Mathlib.Algebra.Ring.Defs
+checked 17326 / 56075 through Mathlib.Algebra.Ring.Defs
+begin 17327-17594 through Mathlib.Algebra.Ring.Hom.Defs
+checked 17594 / 56075 through Mathlib.Algebra.Ring.Hom.Defs
+begin 17595-17853 through Mathlib.Data.List.Sublists
+checked 17853 / 56075 through Mathlib.Data.List.Sublists
+begin 17854-18100 through Mathlib.Data.Finset.Max
+checked 18100 / 56075 through Mathlib.Data.Finset.Max
+begin 18101-18322 through Mathlib.Data.Nat.Cast.Commute
+checked 18322 / 56075 through Mathlib.Data.Nat.Cast.Commute
+begin 18323-18564 through Mathlib.Algebra.Group.Units.Equiv
+checked 18564 / 56075 through Mathlib.Algebra.Group.Units.Equiv
+begin 18565-18785 through Mathlib.Algebra.Order.GroupWithZero.Defs
+checked 18785 / 56075 through Mathlib.Algebra.Order.GroupWithZero.Defs
+begin 18786-19024 through Mathlib.Algebra.Ring.GrindInstances
+checked 19024 / 56075 through Mathlib.Algebra.Ring.GrindInstances
+begin 19025-19322 through Mathlib.Algebra.GroupWithZero.WithZero
+checked 19322 / 56075 through Mathlib.Algebra.GroupWithZero.WithZero
+begin 19323-19559 through Mathlib.Algebra.Order.Monoid.Unbundled.TypeTags
+checked 19559 / 56075 through Mathlib.Algebra.Order.Monoid.Unbundled.TypeTags
+begin 19560-19781 through Mathlib.Algebra.Group.Invertible.Basic
+checked 19781 / 56075 through Mathlib.Algebra.Group.Invertible.Basic
+begin 19782-20046 through Mathlib.Algebra.Order.AbsoluteValue.Basic
+checked 20046 / 56075 through Mathlib.Algebra.Order.AbsoluteValue.Basic
+begin 20047-20268 through Mathlib.Algebra.Order.Ring.Unbundled.Rat
+checked 20268 / 56075 through Mathlib.Algebra.Order.Ring.Unbundled.Rat
+begin 20269-20493 through Mathlib.Tactic.NormNum.Pow
+checked 20493 / 56075 through Mathlib.Tactic.NormNum.Pow
+begin 20494-20774 through Mathlib.Algebra.GroupWithZero.Action.Defs
+checked 20774 / 56075 through Mathlib.Algebra.GroupWithZero.Action.Defs
+begin 20775-21033 through Mathlib.Algebra.Order.Module.Defs
+checked 21033 / 56075 through Mathlib.Algebra.Order.Module.Defs
+begin 21034-21288 through Mathlib.Algebra.Ring.Pi
+checked 21288 / 56075 through Mathlib.Algebra.Ring.Pi
+begin 21289-21520 through Mathlib.Algebra.Module.LinearMap.Defs
+checked 21520 / 56075 through Mathlib.Algebra.Module.LinearMap.Defs
+begin 21521-21744 through Mathlib.Order.ConditionallyCompleteLattice.Defs
+checked 21744 / 56075 through Mathlib.Order.ConditionallyCompleteLattice.Defs
+begin 21745-21992 through Mathlib.Algebra.Order.Nonneg.Lattice
+checked 21992 / 56075 through Mathlib.Algebra.Order.Nonneg.Lattice
+begin 21993-22223 through Mathlib.Tactic.FieldSimp.Lemmas
+checked 22223 / 56075 through Mathlib.Tactic.FieldSimp.Lemmas
+begin 22224-22588 through Mathlib.Algebra.Order.CauSeq.Basic
+checked 22588 / 56075 through Mathlib.Algebra.Order.CauSeq.Basic
+begin 22589-22939 through Mathlib.Basic.Real.Basic
+checked 22939 / 56075 through Mathlib.Basic.Real.Basic
+begin 22940-23236 through Mathlib.Basic.NNReal.Defs
+checked 23236 / 56075 through Mathlib.Basic.NNReal.Defs
+begin 23237-23661 through Mathlib.Order.Filter.Basic
+checked 23661 / 56075 through Mathlib.Order.Filter.Basic
+begin 23662-24034 through Mathlib.Order.Filter.Bases.Basic
+checked 24034 / 56075 through Mathlib.Order.Filter.Bases.Basic
+begin 24035-24280 through Mathlib.Data.Set.Countable
+checked 24280 / 56075 through Mathlib.Data.Set.Countable
+begin 24281-24616 through Mathlib.Algebra.Order.Ring.WithTop
+checked 24616 / 56075 through Mathlib.Algebra.Order.Ring.WithTop
+begin 24617-24836 through Mathlib.Basic.ENNReal.Basic
+checked 24836 / 56075 through Mathlib.Basic.ENNReal.Basic
+begin 24837-25061 through Mathlib.Order.Filter.Lift
+checked 25061 / 56075 through Mathlib.Order.Filter.Lift
+begin 25062-25327 through Mathlib.Topology.Neighborhoods
+checked 25327 / 56075 through Mathlib.Topology.Neighborhoods
+begin 25328-25613 through Mathlib.Topology.Order
+checked 25613 / 56075 through Mathlib.Topology.Order
+begin 25614-25865 through Mathlib.Topology.Constructions.SumProd
+checked 25865 / 56075 through Mathlib.Topology.Constructions.SumProd
+begin 25866-26188 through Mathlib.Topology.UniformSpace.Defs
+checked 26188 / 56075 through Mathlib.Topology.UniformSpace.Defs
+begin 26189-26512 through Mathlib.Topology.MetricSpace.Pseudo.Defs
+checked 26512 / 56075 through Mathlib.Topology.MetricSpace.Pseudo.Defs
+begin 26513-26737 through Mathlib.Order.Cover
+checked 26737 / 56075 through Mathlib.Order.Cover
+begin 26738-27011 through Mathlib.Order.SuccPred.Basic
+checked 27011 / 56075 through Mathlib.Order.SuccPred.Basic
+begin 27012-27286 through Mathlib.Topology.Compactness.Compact
+checked 27286 / 56075 through Mathlib.Topology.Compactness.Compact
+begin 27287-27537 through Mathlib.Topology.Separation.Basic
+checked 27537 / 56075 through Mathlib.Topology.Separation.Basic
+begin 27538-27774 through Mathlib.Order.Filter.CountableInter
+checked 27774 / 56075 through Mathlib.Order.Filter.CountableInter
+begin 27775-28003 through Mathlib.Topology.Order.T5
+checked 28003 / 56075 through Mathlib.Topology.Order.T5
+begin 28004-28232 through Mathlib.Data.Finset.NAry
+checked 28232 / 56075 through Mathlib.Data.Finset.NAry
+begin 28233-28518 through Mathlib.Algebra.Group.Submonoid.Defs
+checked 28518 / 56075 through Mathlib.Algebra.Group.Submonoid.Defs
+begin 28519-28740 through Mathlib.Data.Finsupp.Defs
+checked 28740 / 56075 through Mathlib.Data.Finsupp.Defs
+begin 28741-28977 through Mathlib.Algebra.Group.Equiv.TypeTags
+checked 28977 / 56075 through Mathlib.Algebra.Group.Equiv.TypeTags
+begin 28978-29197 through Mathlib.Logic.Equiv.Fin.Basic
+checked 29197 / 56075 through Mathlib.Logic.Equiv.Fin.Basic
+begin 29198-29426 through Mathlib.Topology.UniformSpace.Pi
+checked 29426 / 56075 through Mathlib.Topology.UniformSpace.Pi
+begin 29427-29652 through Mathlib.Topology.MetricSpace.Basic
+checked 29652 / 56075 through Mathlib.Topology.MetricSpace.Basic
+begin 29653-29884 through Mathlib.Data.ENat.Monoid
+checked 29884 / 56075 through Mathlib.Data.ENat.Monoid
+begin 29885-30112 through Mathlib.Basic.UnivLE
+checked 30112 / 56075 through Mathlib.Basic.UnivLE
+begin 30113-30341 through Mathlib.Order.BourbakiWitt
+checked 30341 / 56075 through Mathlib.Order.BourbakiWitt
+begin 30342-30590 through Mathlib.SetTheory.Cardinal.ENat
+checked 30590 / 56075 through Mathlib.SetTheory.Cardinal.ENat
+begin 30591-30835 through Mathlib.Algebra.Group.Subgroup.Defs
+checked 30835 / 56075 through Mathlib.Algebra.Group.Subgroup.Defs
+begin 30836-31096 through Mathlib.Algebra.Group.Subgroup.Map
+checked 31096 / 56075 through Mathlib.Algebra.Group.Subgroup.Map
+begin 31097-31343 through Mathlib.Order.WellFoundedSet
+checked 31343 / 56075 through Mathlib.Order.WellFoundedSet
+begin 31344-31579 through Mathlib.Algebra.Group.ULift
+checked 31579 / 56075 through Mathlib.Algebra.Group.ULift
+begin 31580-31799 through Mathlib.Topology.Algebra.Monoid
+checked 31799 / 56075 through Mathlib.Topology.Algebra.Monoid
+begin 31800-32066 through Mathlib.Order.LiminfLimsup
+checked 32066 / 56075 through Mathlib.Order.LiminfLimsup
+begin 32067-32346 through Mathlib.Algebra.Ring.Subsemiring.Defs
+checked 32346 / 56075 through Mathlib.Algebra.Ring.Subsemiring.Defs
+begin 32347-32616 through Mathlib.Algebra.Ring.Subsemiring.Basic
+checked 32616 / 56075 through Mathlib.Algebra.Ring.Subsemiring.Basic
+begin 32617-32846 through Mathlib.Algebra.Ring.GeomSum
+checked 32846 / 56075 through Mathlib.Algebra.Ring.GeomSum
+begin 32847-33077 through Mathlib.Topology.EMetricSpace.Lipschitz
+checked 33077 / 56075 through Mathlib.Topology.EMetricSpace.Lipschitz
+begin 33078-33342 through Mathlib.Dynamics.PeriodicPts.Defs
+checked 33342 / 56075 through Mathlib.Dynamics.PeriodicPts.Defs
+begin 33343-33602 through Mathlib.GroupTheory.Coset.Defs
+checked 33602 / 56075 through Mathlib.GroupTheory.Coset.Defs
+begin 33603-33823 through Mathlib.GroupTheory.Coset.Basic
+checked 33823 / 56075 through Mathlib.GroupTheory.Coset.Basic
+begin 33824-34112 through Mathlib.Algebra.Module.Submodule.Lattice
+checked 34112 / 56075 through Mathlib.Algebra.Module.Submodule.Lattice
+begin 34113-34360 through Mathlib.LinearAlgebra.Span.Defs
+checked 34360 / 56075 through Mathlib.LinearAlgebra.Span.Defs
+begin 34361-34580 through Mathlib.Data.Finsupp.Basic
+checked 34580 / 56075 through Mathlib.Data.Finsupp.Basic
+begin 34581-34826 through Mathlib.Algebra.Algebra.Basic
+checked 34826 / 56075 through Mathlib.Algebra.Algebra.Basic
+begin 34827-35048 through Mathlib.Algebra.Prime.Defs
+checked 35048 / 56075 through Mathlib.Algebra.Prime.Defs
+begin 35049-35281 through Mathlib.Order.CompactlyGenerated.Basic
+checked 35281 / 56075 through Mathlib.Order.CompactlyGenerated.Basic
+begin 35282-35551 through Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
+checked 35551 / 56075 through Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
+begin 35552-35776 through Mathlib.Topology.Algebra.OpenSubgroup
+checked 35776 / 56075 through Mathlib.Topology.Algebra.OpenSubgroup
+begin 35777-36004 through Mathlib.LinearAlgebra.LinearIndependent.Basic
+checked 36004 / 56075 through Mathlib.LinearAlgebra.LinearIndependent.Basic
+begin 36005-36231 through Mathlib.RingTheory.Congruence.Basic
+checked 36231 / 56075 through Mathlib.RingTheory.Congruence.Basic
+begin 36232-36452 through Mathlib.Algebra.Algebra.Subalgebra.Basic
+checked 36452 / 56075 through Mathlib.Algebra.Algebra.Subalgebra.Basic
+begin 36453-36734 through Mathlib.Analysis.Normed.Ring.Basic
+checked 36734 / 56075 through Mathlib.Analysis.Normed.Ring.Basic
+begin 36735-37018 through Mathlib.Analysis.Normed.Module.Seminorm.Basic
+checked 37018 / 56075 through Mathlib.Analysis.Normed.Module.Seminorm.Basic
+begin 37019-37238 through Mathlib.Data.ENat.Lattice
+checked 37238 / 56075 through Mathlib.Data.ENat.Lattice
+begin 37239-37458 through Mathlib.LinearAlgebra.TensorProduct.Basic
+checked 37458 / 56075 through Mathlib.LinearAlgebra.TensorProduct.Basic
+begin 37459-37682 through Mathlib.RingTheory.Ideal.Lattice
+checked 37682 / 56075 through Mathlib.RingTheory.Ideal.Lattice
+begin 37683-37918 through Mathlib.RingTheory.Ideal.Operations
+checked 37918 / 56075 through Mathlib.RingTheory.Ideal.Operations
+begin 37919-38152 through Mathlib.RingTheory.Ideal.Quotient.Operations
+checked 38152 / 56075 through Mathlib.RingTheory.Ideal.Quotient.Operations
+begin 38153-38375 through Mathlib.Topology.MetricSpace.HausdorffDistance
+checked 38375 / 56075 through Mathlib.Topology.MetricSpace.HausdorffDistance
+begin 38376-38632 through Mathlib.Algebra.GCDMonoid.Basic
+checked 38632 / 56075 through Mathlib.Algebra.GCDMonoid.Basic
+begin 38633-38930 through Mathlib.GroupTheory.OrderOfElement
+checked 38930 / 56075 through Mathlib.GroupTheory.OrderOfElement
+begin 38931-39156 through Mathlib.Logic.Equiv.PartialEquiv
+checked 39156 / 56075 through Mathlib.Logic.Equiv.PartialEquiv
+begin 39157-39377 through Mathlib.Algebra.GroupWithZero.Submonoid.Primal
+checked 39377 / 56075 through Mathlib.Algebra.GroupWithZero.Submonoid.Primal
+begin 39378-39633 through Mathlib.Algebra.MonoidAlgebra.Defs
+checked 39633 / 56075 through Mathlib.Algebra.MonoidAlgebra.Defs
+begin 39634-39952 through Mathlib.Algebra.Polynomial.Basic
+checked 39952 / 56075 through Mathlib.Algebra.Polynomial.Basic
+begin 39953-40283 through Mathlib.Basic.Complex.Basic
+checked 40283 / 56075 through Mathlib.Basic.Complex.Basic
+begin 40284-40510 through Mathlib.LinearAlgebra.FreeModule.Basic
+checked 40510 / 56075 through Mathlib.LinearAlgebra.FreeModule.Basic
+begin 40511-40806 through Mathlib.Data.Matrix.Mul
+checked 40806 / 56075 through Mathlib.Data.Matrix.Mul
+begin 40807-41063 through Mathlib.Analysis.Complex.Basic
+checked 41063 / 56075 through Mathlib.Analysis.Complex.Basic
+begin 41064-41299 through Mathlib.Analysis.SpecialFunctions.Exp
+checked 41299 / 56075 through Mathlib.Analysis.SpecialFunctions.Exp
+begin 41300-41541 through Mathlib.Analysis.SpecialFunctions.Log.Basic
+checked 41541 / 56075 through Mathlib.Analysis.SpecialFunctions.Log.Basic
+begin 41542-41812 through Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+checked 41812 / 56075 through Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+begin 41813-42034 through Mathlib.Order.IsNormal
+checked 42034 / 56075 through Mathlib.Order.IsNormal
+begin 42035-42263 through Mathlib.SetTheory.Ordinal.Basic
+checked 42263 / 56075 through Mathlib.SetTheory.Ordinal.Basic
+begin 42264-42484 through Mathlib.RingTheory.Finiteness.Cardinality
+checked 42484 / 56075 through Mathlib.RingTheory.Finiteness.Cardinality
+begin 42485-42740 through Mathlib.Algebra.MvPolynomial.Basic
+checked 42740 / 56075 through Mathlib.Algebra.MvPolynomial.Basic
+begin 42741-42992 through Mathlib.Algebra.Polynomial.Degree.Operations
+checked 42992 / 56075 through Mathlib.Algebra.Polynomial.Degree.Operations
+begin 42993-43215 through Mathlib.Algebra.Polynomial.EraseLead
+checked 43215 / 56075 through Mathlib.Algebra.Polynomial.EraseLead
+begin 43216-43443 through Mathlib.Topology.Algebra.UniformConvergence
+checked 43443 / 56075 through Mathlib.Topology.Algebra.UniformConvergence
+begin 43444-43686 through Mathlib.Analysis.Normed.Operator.Basic
+checked 43686 / 56075 through Mathlib.Analysis.Normed.Operator.Basic
+begin 43687-44035 through Mathlib.FieldTheory.IntermediateField.Basic
+checked 44035 / 56075 through Mathlib.FieldTheory.IntermediateField.Basic
+begin 44036-44278 through Mathlib.Algebra.Polynomial.Expand
+checked 44278 / 56075 through Mathlib.Algebra.Polynomial.Expand
+begin 44279-44527 through Mathlib.GroupTheory.MonoidLocalization.Basic
+checked 44527 / 56075 through Mathlib.GroupTheory.MonoidLocalization.Basic
+begin 44528-44777 through Mathlib.RingTheory.Localization.Defs
+checked 44777 / 56075 through Mathlib.RingTheory.Localization.Defs
+begin 44778-45065 through Mathlib.RingTheory.TensorProduct.Basic
+checked 45065 / 56075 through Mathlib.RingTheory.TensorProduct.Basic
+begin 45066-45328 through Mathlib.Algebra.Polynomial.FieldDivision
+checked 45328 / 56075 through Mathlib.Algebra.Polynomial.FieldDivision
+begin 45329-45554 through Mathlib.Data.ZMod.QuotientGroup
+checked 45554 / 56075 through Mathlib.Data.ZMod.QuotientGroup
+begin 45555-45812 through Mathlib.LinearAlgebra.Alternating.Basic
+checked 45812 / 56075 through Mathlib.LinearAlgebra.Alternating.Basic
+begin 45813-46053 through Mathlib.RingTheory.MatrixAlgebra
+checked 46053 / 56075 through Mathlib.RingTheory.MatrixAlgebra
+begin 46054-46290 through Mathlib.Algebra.Polynomial.Splits
+checked 46290 / 56075 through Mathlib.Algebra.Polynomial.Splits
+begin 46291-46567 through Mathlib.FieldTheory.Separable
+checked 46567 / 56075 through Mathlib.FieldTheory.Separable
+begin 46568-46864 through Mathlib.RingTheory.AdjoinRoot
+checked 46864 / 56075 through Mathlib.RingTheory.AdjoinRoot
+begin 46865-47084 through Mathlib.LinearAlgebra.Matrix.Nondegenerate
+checked 47084 / 56075 through Mathlib.LinearAlgebra.Matrix.Nondegenerate
+begin 47085-47304 through Mathlib.Data.Multiset.Fintype
+checked 47304 / 56075 through Mathlib.Data.Multiset.Fintype
+begin 47305-47566 through Mathlib.FieldTheory.SplittingField.Construction
+checked 47566 / 56075 through Mathlib.FieldTheory.SplittingField.Construction
+begin 47567-47845 through Mathlib.Analysis.Normed.Unbundled.SpectralNorm
+checked 47845 / 56075 through Mathlib.Analysis.Normed.Unbundled.SpectralNorm
+begin 47846-48105 through Mathlib.RingTheory.Valuation.Basic
+checked 48105 / 56075 through Mathlib.RingTheory.Valuation.Basic
+begin 48106-48336 through Mathlib.RingTheory.Valuation.ValuativeRel.Basic
+checked 48336 / 56075 through Mathlib.RingTheory.Valuation.ValuativeRel.Basic
+begin 48337-48566 through Mathlib.Topology.Sets.Compacts
+checked 48566 / 56075 through Mathlib.Topology.Sets.Compacts
+begin 48567-48806 through Mathlib.Topology.Algebra.Nonarchimedean.Bases
+checked 48806 / 56075 through Mathlib.Topology.Algebra.Nonarchimedean.Bases
+begin 48807-49065 through Mathlib.FieldTheory.SeparableDegree
+checked 49065 / 56075 through Mathlib.FieldTheory.SeparableDegree
+begin 49066-49306 through Mathlib.CategoryTheory.Iso
+checked 49306 / 56075 through Mathlib.CategoryTheory.Iso
+begin 49307-49532 through Mathlib.Topology.Category.TopCat.Basic
+checked 49532 / 56075 through Mathlib.Topology.Category.TopCat.Basic
+begin 49533-49756 through Mathlib.Topology.Instances.Matrix
+checked 49756 / 56075 through Mathlib.Topology.Instances.Matrix
+begin 49757-50021 through Mathlib.Topology.Algebra.ValuativeRel.ValuativeTopology
+checked 50021 / 56075 through Mathlib.Topology.Algebra.ValuativeRel.ValuativeTopology
+begin 50022-50356 through Mathlib.NumberTheory.Padics.PadicNumbers
+checked 50356 / 56075 through Mathlib.NumberTheory.Padics.PadicNumbers
+begin 50357-50583 through Langlands.LocalField.Definitions
+checked 50583 / 56075 through Langlands.LocalField.Definitions
+begin 50584-50809 through Langlands.Galois.Local.AbsoluteDefinitions
+checked 50809 / 56075 through Langlands.Galois.Local.AbsoluteDefinitions
+begin 50810-51051 through Mathlib.FieldTheory.Finite.Extension
+checked 51051 / 56075 through Mathlib.FieldTheory.Finite.Extension
+begin 51052-51282 through Mathlib.RepresentationTheory.Intertwining
+checked 51282 / 56075 through Mathlib.RepresentationTheory.Intertwining
+begin 51283-51507 through Langlands.WeilDeligne.Twist
+checked 51507 / 56075 through Langlands.WeilDeligne.Twist
+begin 51508-51741 through Mathlib.MeasureTheory.MeasurableSpace.Defs
+checked 51741 / 56075 through Mathlib.MeasureTheory.MeasurableSpace.Defs
+begin 51742-51977 through Mathlib.MeasureTheory.OuterMeasure.Basic
+checked 51977 / 56075 through Mathlib.MeasureTheory.OuterMeasure.Basic
+begin 51978-52249 through Mathlib.MeasureTheory.Measure.MeasureSpaceDef
+checked 52249 / 56075 through Mathlib.MeasureTheory.Measure.MeasureSpaceDef
+begin 52250-52488 through Mathlib.MeasureTheory.Measure.Restrict
+checked 52488 / 56075 through Mathlib.MeasureTheory.Measure.Restrict
+begin 52489-52709 through Mathlib.MeasureTheory.Measure.Regular
+checked 52709 / 56075 through Mathlib.MeasureTheory.Measure.Regular
+begin 52710-52972 through Mathlib.MeasureTheory.Function.SimpleFunc
+checked 52972 / 56075 through Mathlib.MeasureTheory.Function.SimpleFunc
+begin 52973-53218 through Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+checked 53218 / 56075 through Mathlib.MeasureTheory.Function.StronglyMeasurable.Basic
+begin 53219-53439 through Mathlib.Order.Filter.ENNReal
+checked 53439 / 56075 through Mathlib.Order.Filter.ENNReal
+begin 53440-53674 through Mathlib.MeasureTheory.Integral.MeanInequalities
+checked 53674 / 56075 through Mathlib.MeasureTheory.Integral.MeanInequalities
+begin 53675-53920 through Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
+checked 53920 / 56075 through Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
+begin 53921-54140 through Langlands.Representation.Category.Basic
+checked 54140 / 56075 through Langlands.Representation.Category.Basic
+begin 54141-54374 through Mathlib.RingTheory.Trace.Defs
+checked 54374 / 56075 through Mathlib.RingTheory.Trace.Defs
+begin 54375-54598 through Langlands.ClassFieldTheory.Local.ProfiniteReciprocityStatement
+checked 54598 / 56075 through Langlands.ClassFieldTheory.Local.ProfiniteReciprocityStatement
+begin 54599-54835 through Mathlib.Analysis.SpecialFunctions.Complex.Circle
+checked 54835 / 56075 through Mathlib.Analysis.SpecialFunctions.Complex.Circle
+begin 54836-55056 through Langlands.Weil.Representation.InductionContinuity
+checked 55056 / 56075 through Langlands.Weil.Representation.InductionContinuity
+begin 55057-55365 through Mathlib.FieldTheory.RatFunc.Basic
+checked 55365 / 56075 through Mathlib.FieldTheory.RatFunc.Basic
+begin 55366-55612 through Langlands.Representation.RankinSelberg.QuotientIntegrals
+checked 55612 / 56075 through Langlands.Representation.RankinSelberg.QuotientIntegrals
+begin 55613-55832 through Langlands.Representation.RankinSelberg.LocalFactor
+checked 55832 / 56075 through Langlands.Representation.RankinSelberg.LocalFactor
+begin 55833-56052 through Langlands.Representation.Classification.LanglandsData
+checked 56052 / 56075 through Langlands.Representation.Classification.LanglandsData
+begin 56053-56075 through Langlands.Correspondence.FullSpecification
+checked 56075 / 56075 through Langlands.Correspondence.FullSpecification
+Restored and compared 41702 original theorem records
+PASS: Langlands.Correspondence.FullCorrespondenceStatement, 56075 declarations, axioms [Quot.sound, Classical.choice, propext]
+input count 0
+PASS 56075 kernel records in 215 files, last count 56075, last record Langlands.Correspondence.IsFullCorrespondence

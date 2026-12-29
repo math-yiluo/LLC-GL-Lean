@@ -1,6 +1,6 @@
 # Verification record
 
-Run on Gorilla on 26 December 2026 in an isolated directory with Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`. Analysis and tests used low CPU priority. The heavy jobs ran under dedicated systemd units with nice 19, CPU weight 1 and idle I/O scheduling. No task worker, production validation slot or public-library publication was used.
+Started on Gorilla on 26 December 2026 UTC in an isolated directory with Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`. Analysis and tests used low CPU priority. The heavy jobs ran under dedicated systemd units with nice 19, CPU weight 1 and idle I/O scheduling. No task worker, production validation slot or public-library publication was used.
 
 ## What was checked
 
@@ -14,9 +14,11 @@ Run on Gorilla on 26 December 2026 in an isolated directory with Lean 4.35.0, co
 | Automorphic direction | [Additional run](audit/direct.log) checks [the direct characterization](LLCGLDirect.lean) and the updated consumer. Both modules were replayed with `leanchecker`. The comparison theorem and its application `LLCGLAudit.harrisTaylor` use exactly the three axioms below. |
 | Independent constant traversal | [DeclAudit](scripts/DeclAudit.lean) walked referenced types and bodies, including opaque proofs, constructors and mutual inductive groups, without relying on the axiom cache. [Raw transcript](audit/constant-trace.log). |
 | Statement kernel replay | The 56,075 reachable declarations of the statement passed [replay starting in an empty Lean kernel environment](audit/statement-replay.log). |
-| Proof kernel replay | The stronger empty-environment replay for the full proof is recorded separately when finished. No conclusion about its success is inferred from the module checks. |
+| Proof kernel replay | [The resumed replay](REPLAY.md) has passed both Artin–Schreier comparison theorems. The remaining results still need to be checked before a full success can be reported. |
 
 The two approaches agree on the exact axiom set of the main theorem and statement. It is `propext`, `Classical.choice`, `Quot.sound`. The traversal found no `sorryAx`, no other axiom and no unsafe or partial constant in the reachable graph. These are checks of formal dependencies. The route from Lean definitions to the conventional mathematical reading is examined separately in [SEMANTICS.md](SEMANTICS.md).
+
+The [replay investigation](REPLAY.md) explains the second bottleneck, the exact proof checks and the recovery of the first 1,059,478 reachable declarations.
 
 ## A replay ordering issue
 

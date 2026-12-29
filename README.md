@@ -13,6 +13,8 @@ A source extraction of the statement and proof in [Langlands Library](https://gi
 | [LLCGLDirect.lean](LLCGLDirect.lean) · [LLCGLFormulation.lean](LLCGLFormulation.lean) · [LLCGLCheck.lean](LLCGLCheck.lean) | Read the five conditions for automorphic inputs, the equivalence with the original formulation and its application to the proof. |
 | [Verification record](VERIFICATION.md) | Check the exact scope of source builds, kernel replays, transitive axioms and upstream placeholders. |
 
+The [replay notes](REPLAY.md) document the Artin–Schreier comparison, the use of proof opacity and the recovery of the already checked prefix.
+
 ## Contents
 
 The source tree is cut at **module boundaries**. All 51,215 selected library modules retain their corresponding Markdown notes. The locked Weil package contributes another 18,027 Lean files under [external/weil-conjectures](external/weil-conjectures). Lean itself, Mathlib and Mathlib's packages are external dependencies with exact versions and a [per-module hash inventory](audit/external.tsv). Generated object files are excluded.

@@ -1,0 +1,85 @@
+// One-time, read-only relocation of the serialized, frozen constant map.
+// The caller checks the two input digests and loads the exact same .olean tree.
+// No declaration parser or constructor. No heap data from outside the ConstMap.
+#include <cstdio>
+#include <cstdint>
+#include <vector>
+#include <map>
+#include <unordered_map>
+#include <string>
+#include <fstream>
+#include <cassert>
+#include <cstdlib>
+#include <sys/mman.h>
+#include <sys/stat.h>
+#include <fcntl.h>
+#undef NDEBUG
+#include <assert.h>
+using namespace std;
+using U=uint64_t;
+struct R {U lo,hi,now;};
+struct T {U start,end;};
+extern "C" void* llc_restore_constmap(void* arg) {
+ const char* root="../saved-state/";
+ string line;unordered_map<string,T> byfile;
+ ifstream now("/proc/self/maps");
+ while(getline(now,line)){
+  if(line.find(".olean")==string::npos && line.find(".ir")==string::npos)continue;
+  U a,b,o;int pos=0;
+  assert(sscanf(line.c_str(),"%lx-%lx %*s %lx %*s %*s %n",&a,&b,&o,&pos)==3);
+  auto path=line.substr(pos);
+  if(path.find(".olean")==string::npos && path.find(".ir")==string::npos)continue;
+  if(o==0)assert(byfile.emplace(path,T{a,b}).second);
+ }
+ ifstream origins("../origins.tmp");
+ while(getline(origins,line)){
+   int pos=0;U a,len;assert(sscanf(line.c_str(),"%lu %lu %n",&a,&len,&pos)==2);
+   string path=line.substr(pos);
+   if(path.find(".olean")==string::npos)continue;
+   if(byfile.count(path))continue;
+   char *q=realpath(path.c_str(),nullptr); if(q){byfile.emplace(string(q),T{a,a+((len+4095)&~4095ULL)});free(q);}
+ }
+ vector<R> regs; ifstream ranges(string(root)+"state.regions");
+ while(getline(ranges,line)){
+  U a,b;int pos=0;assert(sscanf(line.c_str(),"%lx %lx %n",&a,&b,&pos)==2);
+  string path=line.substr(pos);auto v=byfile.find(path);
+  if(v==byfile.end()){fprintf(stderr,"missing pinned mapped input: %s\n",path.c_str());abort();}
+  assert((regs.empty()||regs.back().hi<=a) && v->second.end-v->second.start==b-a);
+  regs.push_back({a,b,v->second.start});
+ }
+ assert(regs.size()==93213);
+ fprintf(stderr,"Matched %zu/93213 source regions\n",regs.size());
+ int fd=open((string(root)+"state.raw").c_str(),O_RDONLY);
+ struct stat st;assert(fd>=0 && fstat(fd,&st)==0 && st.st_size==726836104);
+ U *start=(U*)mmap(nullptr,st.st_size,PROT_READ|PROT_WRITE,MAP_PRIVATE,fd,0);
+ assert(start!=(U*)MAP_FAILED && start[1]==1);
+ U *end=start+st.st_size/8;
+ unordered_map<U,U> moved;
+ moved.reserve(16000000);size_t shared=0;
+ for(auto j=start+2;j<end-1;){
+  assert(j+2<end && j[1]>0 && j[1]<(U)(end-j-2) && j[0] && !(j[0]&7));
+  assert(moved.emplace(*j,(U)(j+2)).second);
+  j+=2+j[1];
+ }
+ assert(moved.size()==15335342 && end[-1]==0);
+ for(auto j=start+2;j<end-1;){
+  U sz=j[1],*p=j+2,h=*p,tag=h>>56;
+  assert(tag<=243 || tag==246 || tag==249);
+  *p=h&~0xFFFFFFFFULL; // immortal objects as in a compacted region
+  U n=tag==246?p[1]:tag==249?0:(h>>48)&255;
+  U from=tag==246?3:1; assert(from+n<=sz);
+  for(U k=from;k<from+n;k++){
+   U v=p[k]; if(v&1)continue;
+   auto itr=moved.find(v);
+   if(itr!=moved.end()) {p[k]=itr->second;continue;}
+   size_t i=0,r=regs.size();
+   while(i<r){size_t mid=(i+r)/2; if(regs[mid].lo<=v)i=mid+1;else r=mid;}
+   assert(i && regs[i-1].lo<=v && v<regs[i-1].hi);
+   p[k]=regs[i-1].now+(v-regs[i-1].lo);++shared;
+  }
+  j+=sz+2;
+ }
+ assert(shared==6300030);
+ fprintf(stderr,"Rebased %zu immutable nodes, %zu region references\n",moved.size(),shared);
+ return (void*)moved.at(start[0]);
+}

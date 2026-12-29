@@ -1,0 +1,8 @@
+full, 6190 modules, type hash 2923890263, term hash 2162751052
+timeout _private.WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierTranslationAlgebra.0.AlgebraicGeometry.ProEtale.translation_eq with limit 35000000 in 108391ms
+restricted, 6190 modules, type hash 2923890263, term hash 2162751052
+accepted _private.WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierTranslationAlgebra.0.AlgebraicGeometry.ProEtale.translation_eq with limit 35000000 in 62677ms
+module, 6040 modules, type hash 2923890263, term hash 2162751052
+accepted _private.WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierTranslationAlgebra.0.AlgebraicGeometry.ProEtale.translation_eq with limit 35000000 in 59290ms
+restricted, 6190 modules, type hash 2923890263, term hash 2162751052
+accepted _private.WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierTranslationAlgebra.0.AlgebraicGeometry.ProEtale.translation_eq with limit 35000000 in 72901ms
