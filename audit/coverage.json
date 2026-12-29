@@ -1,0 +1,37 @@
+{
+  "proof_inventory_sha256": "abe12a2ffee35e1c81e889620dc0537495e46d19968086d39c7b2b5f6add136f",
+  "prefix_count": 1059478,
+  "generated_auxiliary_records": 4660,
+  "prefix_sorted_indices_sha256": "dc3d0aaae29ff93a1d8b23c4e39a0af43a09967f3617646ee645c17ef6b2583c",
+  "continued_count": 54954,
+  "continued_indices_sha256": "b084acc912bcff5e2b03b592673d7108f6e96c8c653c5b204f7c5c5785e21532",
+  "total": 1114432,
+  "rechecked_files": 195,
+  "event_positions": {
+    "_private.WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierTranslationAlgebra.0.AlgebraicGeometry.ProEtale.translation_eq": 2799,
+    "AlgebraicGeometry.ProEtale.condensedArtinSchreierTranslation_algebra": 2886,
+    "Langlands.Correspondence.fullCorrespondenceStatement": 54954
+  },
+  "accepted_by_kind": {
+    "theorem": 919228,
+    "definition": 182505,
+    "inductive": 5619,
+    "constructor": 6020,
+    "recursor": 937,
+    "axiom": 3,
+    "quotient": 4,
+    "opaque": 116
+  },
+  "checked_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "excluded_placeholders": 14,
+  "overlap": 0,
+  "missing": 0,
+  "snapshot_sha256": [
+    "5105d5fe5c63294514689244e45929fbfadf6ba32f08764493ac677a546725c8",
+    "7e2ccad20382cdf22011d802050579d526c0dcf6e3caa33cafb1d7e1d9689d42"
+  ]
+}

@@ -1,0 +1,1114 @@
+state.raw: OK
+state.regions: OK
+Tue Dec 29 03:18:02 AM UTC 2026
+loaded 80650 modules, selecting 1114432 declarations
+Matched 93213/93213 source regions
+Rebased 15335342 immutable nodes, 6300030 region references
+compared 100000
+compared 200000
+compared 300000
+compared 400000
+compared 500000
+compared 600000
+compared 700000
+compared 800000
+compared 900000
+compared 1000000
+recovered 1064138 generated alpha-only 0 missing 0 axioms [Quot.sound, Classical.choice, propext]
+Confirmed 1059478 reachable constants in frozen kernel. Generated extras 4660. Remaining 54954
+Resuming with 868547 previously checked proofs
+begin 1059479-1059717 through Langlands.BushnellKutzko.PositiveDepthDerivedCharacterProof
+Kernel checked 28 entries in 3081ms
+checked 1059717 / 1114432 through Langlands.BushnellKutzko.PositiveDepthDerivedCharacterProof
+begin 1059718-1059954 through Langlands.BushnellKutzko.ShiftedSimpleLowerHTransfer
+checked 1059954 / 1114432 through Langlands.BushnellKutzko.ShiftedSimpleLowerHTransfer
+begin 1059955-1060174 through Langlands.BushnellKutzko.SplitTypeJacquet.CentralizerCoordinates
+checked 1060174 / 1114432 through Langlands.BushnellKutzko.SplitTypeJacquet.CentralizerCoordinates
+begin 1060175-1060407 through Langlands.BushnellKutzko.SplitTypeJacquet.BetaExtensionDeterminantCharacter
+Kernel checked 7 entries in 15287ms
+checked 1060407 / 1114432 through Langlands.BushnellKutzko.SplitTypeJacquet.BetaExtensionDeterminantCharacter
+begin 1060408-1060669 through Langlands.BushnellKutzko.SplitTypeJacquet.HeckeSupport
+checked 1060669 / 1114432 through Langlands.BushnellKutzko.SplitTypeJacquet.HeckeSupport
+begin 1060670-1060895 through Langlands.BushnellKutzko.SplitTypeJacquet.CutIntertwining
+checked 1060895 / 1114432 through Langlands.BushnellKutzko.SplitTypeJacquet.CutIntertwining
+begin 1060896-1061131 through Langlands.BushnellKutzko.LevelZeroSwapStep
+checked 1061131 / 1114432 through Langlands.BushnellKutzko.LevelZeroSwapStep
+begin 1061132-1061398 through Langlands.BushnellKutzko.LevelZeroAdaptedBasis
+checked 1061398 / 1114432 through Langlands.BushnellKutzko.LevelZeroAdaptedBasis
+begin 1061399-1061666 through Langlands.BushnellKutzko.PositiveDepthTypeHeckeInvertibilityReduction
+checked 1061666 / 1114432 through Langlands.BushnellKutzko.PositiveDepthTypeHeckeInvertibilityReduction
+begin 1061667-1061902 through Langlands.BushnellKutzko.BlockLevelCalculus
+checked 1061902 / 1114432 through Langlands.BushnellKutzko.BlockLevelCalculus
+begin 1061903-1062206 through Langlands.Correspondence.BushnellKutzkoLabelTowers
+Kernel checked 32 entries in 18616ms
+checked 1062206 / 1114432 through Langlands.Correspondence.BushnellKutzkoLabelTowers
+begin 1062207-1062446 through WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierProjectorDescent
+Kernel checked 113 entries in 8509ms
+Kernel checked 63 entries in 15648ms
+checked 1062446 / 1114432 through WeilConjectures.AlgebraicGeometry.CondensedArtinSchreierProjectorDescent
+begin 1062447-1062689 through Langlands.Correspondence.Laumon.FourierRealization
+checked 1062689 / 1114432 through Langlands.Correspondence.Laumon.FourierRealization
+begin 1062690-1062925 through Langlands.Correspondence.Laumon.TameCovers
+Kernel checked 18 entries in 4382ms
+checked 1062925 / 1114432 through Langlands.Correspondence.Laumon.TameCovers
+begin 1062926-1063188 through Langlands.Correspondence.Laumon.StrictTargetTraitStructure
+Kernel checked 34 entries in 4090ms
+Kernel checked 31 entries in 4785ms
+checked 1063188 / 1114432 through Langlands.Correspondence.Laumon.StrictTargetTraitStructure
+begin 1063189-1063473 through Langlands.Correspondence.Laumon.NearbyGenericFibre
+Kernel checked 118 entries in 20122ms
+Kernel checked 79 entries in 16054ms
+Kernel checked 59 entries in 11810ms
+Kernel checked 18 entries in 5496ms
+checked 1063473 / 1114432 through Langlands.Correspondence.Laumon.NearbyGenericFibre
+begin 1063474-1064609 through Langlands.Correspondence.Laumon.VanishingCycles
+Kernel checked 259 entries in 34592ms
+Kernel checked 375 entries in 70083ms
+Kernel checked 384 entries in 88347ms
+Kernel checked 91 entries in 24536ms
+Kernel checked 21 entries in 38324ms
+Kernel checked 6 entries in 15046ms
+checked 1064609 / 1114432 through Langlands.Correspondence.Laumon.VanishingCycles
+begin 1064610-1065154 through Langlands.Correspondence.Laumon.FourierTraitRestriction
+Kernel checked 158 entries in 4634ms
+Kernel checked 154 entries in 11491ms
+Kernel checked 74 entries in 13015ms
+Kernel checked 30 entries in 5303ms
+Kernel checked 12 entries in 6413ms
+Kernel checked 8 entries in 13427ms
+checked 1065154 / 1114432 through Langlands.Correspondence.Laumon.FourierTraitRestriction
+begin 1065155-1065472 through Langlands.Correspondence.Laumon.EulerPoincare
+checked 1065472 / 1114432 through Langlands.Correspondence.Laumon.EulerPoincare
+begin 1065473-1065693 through Langlands.Correspondence.Laumon.KernelAcyclicity
+checked 1065693 / 1114432 through Langlands.Correspondence.Laumon.KernelAcyclicity
+begin 1065694-1066011 through Langlands.Correspondence.Laumon.IsolatedNearbyCycles
+Kernel checked 75 entries in 12218ms
+Kernel checked 27 entries in 5246ms
+Kernel checked 85 entries in 21590ms
+Kernel checked 101 entries in 32454ms
+Kernel checked 15 entries in 5600ms
+Kernel checked 4 entries in 3623ms
+checked 1066011 / 1114432 through Langlands.Correspondence.Laumon.IsolatedNearbyCycles
+begin 1066012-1066261 through Langlands.Correspondence.Laumon.TameFourier
+Kernel checked 98 entries in 6876ms
+Kernel checked 67 entries in 5880ms
+Kernel checked 54 entries in 6039ms
+Kernel checked 21 entries in 4312ms
+Kernel checked 5 entries in 7978ms
+checked 1066261 / 1114432 through Langlands.Correspondence.Laumon.TameFourier
+begin 1066262-1066746 through Langlands.Correspondence.Laumon.FourierFiniteCycles
+Kernel checked 103 entries in 3777ms
+Kernel checked 139 entries in 11491ms
+Kernel checked 44 entries in 3736ms
+Kernel checked 23 entries in 5919ms
+Kernel checked 4 entries in 11994ms
+checked 1066746 / 1114432 through Langlands.Correspondence.Laumon.FourierFiniteCycles
+begin 1066747-1066981 through Langlands.Correspondence.Laumon.LocalFourier
+Kernel checked 57 entries in 4560ms
+Kernel checked 13 entries in 4188ms
+checked 1066981 / 1114432 through Langlands.Correspondence.Laumon.LocalFourier
+begin 1066982-1067482 through Langlands.Correspondence.Laumon.TraitSpecialization
+Kernel checked 161 entries in 6348ms
+Kernel checked 121 entries in 7025ms
+Kernel checked 78 entries in 4851ms
+Kernel checked 25 entries in 3200ms
+Kernel checked 26 entries in 12005ms
+Kernel checked 4 entries in 3524ms
+checked 1067482 / 1114432 through Langlands.Correspondence.Laumon.TraitSpecialization
+begin 1067483-1067970 through Langlands.Correspondence.Laumon.StationaryPhase
+Kernel checked 142 entries in 6742ms
+Kernel checked 142 entries in 19321ms
+Kernel checked 34 entries in 5489ms
+Kernel checked 18 entries in 7099ms
+Kernel checked 8 entries in 7010ms
+Kernel checked 5 entries in 15682ms
+checked 1067970 / 1114432 through Langlands.Correspondence.Laumon.StationaryPhase
+begin 1067971-1068689 through Langlands.Correspondence.Laumon.LocalFourierComparison
+Kernel checked 122 entries in 4929ms
+Kernel checked 139 entries in 6523ms
+Kernel checked 167 entries in 14550ms
+Kernel checked 67 entries in 14405ms
+Kernel checked 69 entries in 19487ms
+Kernel checked 32 entries in 9705ms
+Kernel checked 10 entries in 14534ms
+Kernel checked 3 entries in 3283ms
+checked 1068689 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierComparison
+begin 1068690-1068952 through Langlands.Correspondence.Laumon.CohomologySheafRestriction
+Kernel checked 101 entries in 3358ms
+checked 1068952 / 1114432 through Langlands.Correspondence.Laumon.CohomologySheafRestriction
+begin 1068953-1069181 through Langlands.Correspondence.Laumon.DerivedOpenExtensionPullback
+Kernel checked 90 entries in 7630ms
+Kernel checked 44 entries in 9612ms
+Kernel checked 33 entries in 23949ms
+Kernel checked 17 entries in 15682ms
+Kernel checked 13 entries in 7008ms
+checked 1069181 / 1114432 through Langlands.Correspondence.Laumon.DerivedOpenExtensionPullback
+begin 1069182-1069694 through Langlands.Correspondence.Laumon.LocalFourierOriginStalkMap
+Kernel checked 104 entries in 4581ms
+Kernel checked 73 entries in 8112ms
+Kernel checked 120 entries in 5198ms
+Kernel checked 172 entries in 12827ms
+Kernel checked 10 entries in 4198ms
+Kernel checked 9 entries in 7374ms
+Kernel checked 3 entries in 6451ms
+checked 1069694 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierOriginStalkMap
+begin 1069695-1069942 through Langlands.Correspondence.Laumon.EndConstantsGalois
+Kernel checked 81 entries in 8311ms
+Kernel checked 41 entries in 5944ms
+Kernel checked 35 entries in 4687ms
+Kernel checked 32 entries in 5664ms
+Kernel checked 24 entries in 11288ms
+Kernel checked 8 entries in 4090ms
+Kernel checked 9 entries in 4284ms
+Kernel checked 2 entries in 3108ms
+checked 1069942 / 1114432 through Langlands.Correspondence.Laumon.EndConstantsGalois
+begin 1069943-1070167 through Langlands.Correspondence.Laumon.LocalFourierOriginStalkIso
+Kernel checked 69 entries in 31085ms
+Kernel checked 37 entries in 50834ms
+Kernel checked 36 entries in 36871ms
+Kernel checked 32 entries in 21424ms
+Kernel checked 19 entries in 5580ms
+Kernel checked 12 entries in 6429ms
+Kernel checked 4 entries in 5761ms
+Kernel checked 4 entries in 4399ms
+Kernel checked 4 entries in 4937ms
+Kernel checked 4 entries in 4256ms
+checked 1070167 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierOriginStalkIso
+begin 1070168-1070390 through Langlands.Correspondence.Laumon.FourierZeroExtensionInputs
+Kernel checked 98 entries in 34855ms
+Kernel checked 42 entries in 4944ms
+Kernel checked 3 entries in 37071ms
+Kernel checked 1 entries in 25991ms
+Kernel checked 1 entries in 17002ms
+checked 1070390 / 1114432 through Langlands.Correspondence.Laumon.FourierZeroExtensionInputs
+begin 1070391-1070620 through Langlands.Correspondence.Laumon.CompletionLisse
+checked 1070620 / 1114432 through Langlands.Correspondence.Laumon.CompletionLisse
+begin 1070621-1070844 through FontaineWintenberger.LocalField.Spectral.CompatibleNorm
+checked 1070844 / 1114432 through FontaineWintenberger.LocalField.Spectral.CompatibleNorm
+begin 1070845-1071066 through Langlands.LinearAlgebra.ComplementChainDecomposition
+checked 1071066 / 1114432 through Langlands.LinearAlgebra.ComplementChainDecomposition
+begin 1071067-1071325 through Langlands.Correspondence.Laumon.WeilRealizationOperations
+checked 1071325 / 1114432 through Langlands.Correspondence.Laumon.WeilRealizationOperations
+begin 1071326-1071563 through Langlands.Correspondence.Laumon.CondensedDirectImageTensor
+checked 1071563 / 1114432 through Langlands.Correspondence.Laumon.CondensedDirectImageTensor
+begin 1071564-1071796 through Langlands.Correspondence.Laumon.FourierLissityReduction
+Kernel checked 117 entries in 12827ms
+Kernel checked 49 entries in 9140ms
+Kernel checked 10 entries in 3700ms
+checked 1071796 / 1114432 through Langlands.Correspondence.Laumon.FourierLissityReduction
+begin 1071797-1072043 through Langlands.Correspondence.Laumon.CanonicalExtension
+Kernel checked 25 entries in 3683ms
+checked 1072043 / 1114432 through Langlands.Correspondence.Laumon.CanonicalExtension
+begin 1072044-1072332 through Langlands.Correspondence.Laumon.ArithmeticFourierPuncturedPlane
+Kernel checked 40 entries in 12387ms
+Kernel checked 33 entries in 24496ms
+Kernel checked 19 entries in 52687ms
+checked 1072332 / 1114432 through Langlands.Correspondence.Laumon.ArithmeticFourierPuncturedPlane
+begin 1072333-1072747 through Langlands.Correspondence.Laumon.LocalTameFourier
+Kernel checked 143 entries in 9331ms
+Kernel checked 81 entries in 13285ms
+Kernel checked 77 entries in 15741ms
+Kernel checked 70 entries in 5577ms
+Kernel checked 16 entries in 4750ms
+checked 1072747 / 1114432 through Langlands.Correspondence.Laumon.LocalTameFourier
+begin 1072748-1072985 through Langlands.Correspondence.Laumon.CanonicalExtensionBaseChange
+Kernel checked 85 entries in 7841ms
+Kernel checked 11 entries in 4540ms
+checked 1072985 / 1114432 through Langlands.Correspondence.Laumon.CanonicalExtensionBaseChange
+begin 1072986-1073205 through Langlands.Correspondence.Laumon.TameCoverGeneration
+Kernel checked 38 entries in 3074ms
+Kernel checked 12 entries in 9024ms
+checked 1073205 / 1114432 through Langlands.Correspondence.Laumon.TameCoverGeneration
+begin 1073206-1073430 through Langlands.CategoryTheory.Galois.EquivalenceRetraction
+checked 1073430 / 1114432 through Langlands.CategoryTheory.Galois.EquivalenceRetraction
+begin 1073431-1073671 through Langlands.Cohomology.HomogeneousCochainFunctions
+Kernel checked 115 entries in 5367ms
+Kernel checked 35 entries in 17119ms
+Kernel checked 25 entries in 72035ms
+checked 1073671 / 1114432 through Langlands.Cohomology.HomogeneousCochainFunctions
+begin 1073672-1073891 through Langlands.Correspondence.Laumon.ArtinSchreierComparisonProof
+Kernel checked 94 entries in 22615ms
+Kernel checked 48 entries in 5687ms
+Kernel checked 32 entries in 5481ms
+Kernel checked 5 entries in 27830ms
+Kernel checked 2 entries in 21568ms
+Kernel checked 2 entries in 20186ms
+checked 1073891 / 1114432 through Langlands.Correspondence.Laumon.ArtinSchreierComparisonProof
+begin 1073892-1074123 through Langlands.Correspondence.Laumon.FiberAutomorphismTransport
+checked 1074123 / 1114432 through Langlands.Correspondence.Laumon.FiberAutomorphismTransport
+begin 1074124-1074344 through Langlands.Correspondence.Laumon.SplitCovers
+Kernel checked 90 entries in 18185ms
+checked 1074344 / 1114432 through Langlands.Correspondence.Laumon.SplitCovers
+begin 1074345-1074567 through Langlands.Correspondence.Laumon.SplitCurveRamification
+checked 1074567 / 1114432 through Langlands.Correspondence.Laumon.SplitCurveRamification
+begin 1074568-1074795 through Langlands.Correspondence.Laumon.LaurentKummerGaloisLiftProof
+checked 1074795 / 1114432 through Langlands.Correspondence.Laumon.LaurentKummerGaloisLiftProof
+begin 1074796-1075031 through Langlands.Correspondence.Laumon.CompletionSwanTransport
+checked 1075031 / 1114432 through Langlands.Correspondence.Laumon.CompletionSwanTransport
+begin 1075032-1075272 through Langlands.Correspondence.Laumon.StationaryPhaseSupportGeometry
+Kernel checked 16 entries in 3769ms
+checked 1075272 / 1114432 through Langlands.Correspondence.Laumon.StationaryPhaseSupportGeometry
+begin 1075273-1075494 through Langlands.Correspondence.Laumon.LocalFourierLisseLiftProperties
+checked 1075494 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierLisseLiftProperties
+begin 1075495-1075737 through Langlands.Correspondence.Laumon.GeometricPointCoefficientSections
+Kernel checked 97 entries in 3353ms
+Kernel checked 44 entries in 8715ms
+Kernel checked 16 entries in 5488ms
+Kernel checked 7 entries in 3892ms
+Kernel checked 3 entries in 5407ms
+checked 1075737 / 1114432 through Langlands.Correspondence.Laumon.GeometricPointCoefficientSections
+begin 1075738-1076213 through Langlands.Correspondence.Laumon.IdentityTraitNearbySections
+Kernel checked 92 entries in 4237ms
+Kernel checked 97 entries in 4290ms
+Kernel checked 154 entries in 22979ms
+Kernel checked 28 entries in 6142ms
+Kernel checked 28 entries in 13890ms
+Kernel checked 10 entries in 4906ms
+Kernel checked 1 entries in 16236ms
+checked 1076213 / 1114432 through Langlands.Correspondence.Laumon.IdentityTraitNearbySections
+begin 1076214-1076459 through Langlands.Correspondence.Laumon.FourierInfinityNearbyRank
+Kernel checked 94 entries in 5635ms
+Kernel checked 28 entries in 6943ms
+Kernel checked 2 entries in 11979ms
+checked 1076459 / 1114432 through Langlands.Correspondence.Laumon.FourierInfinityNearbyRank
+begin 1076460-1076686 through Langlands.Correspondence.Laumon.FieldMonodromyStalk
+Kernel checked 13 entries in 3662ms
+checked 1076686 / 1114432 through Langlands.Correspondence.Laumon.FieldMonodromyStalk
+begin 1076687-1076909 through Langlands.Correspondence.Laumon.ZeroExtensionWeilStalk
+Kernel checked 80 entries in 8715ms
+Kernel checked 32 entries in 43171ms
+Kernel checked 40 entries in 25009ms
+checked 1076909 / 1114432 through Langlands.Correspondence.Laumon.ZeroExtensionWeilStalk
+begin 1076910-1077216 through Langlands.Correspondence.Laumon.LocalFourierGlobalMonodromyReduction
+Kernel checked 96 entries in 12033ms
+Kernel checked 62 entries in 23932ms
+Kernel checked 52 entries in 12137ms
+Kernel checked 62 entries in 11729ms
+Kernel checked 9 entries in 3217ms
+Kernel checked 13 entries in 10078ms
+Kernel checked 5 entries in 12129ms
+Kernel checked 4 entries in 16018ms
+Kernel checked 2 entries in 12459ms
+Kernel checked 2 entries in 11243ms
+checked 1077216 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierGlobalMonodromyReduction
+begin 1077217-1077442 through Langlands.Correspondence.Laumon.DerivedPullbackCoherence
+Kernel checked 67 entries in 3701ms
+Kernel checked 55 entries in 3977ms
+Kernel checked 47 entries in 5919ms
+Kernel checked 2 entries in 3037ms
+checked 1077442 / 1114432 through Langlands.Correspondence.Laumon.DerivedPullbackCoherence
+begin 1077443-1077720 through Langlands.Correspondence.Laumon.VanishingCyclesCoefficientExchange
+Kernel checked 75 entries in 11234ms
+Kernel checked 34 entries in 25277ms
+Kernel checked 95 entries in 15809ms
+Kernel checked 51 entries in 15434ms
+Kernel checked 9 entries in 5906ms
+Kernel checked 6 entries in 11537ms
+Kernel checked 3 entries in 6925ms
+Kernel checked 3 entries in 11028ms
+Kernel checked 2 entries in 3816ms
+checked 1077720 / 1114432 through Langlands.Correspondence.Laumon.VanishingCyclesCoefficientExchange
+begin 1077721-1078033 through Langlands.Correspondence.Laumon.StationaryPhaseTargetEquivariance
+Kernel checked 66 entries in 7704ms
+Kernel checked 46 entries in 10766ms
+Kernel checked 50 entries in 15958ms
+Kernel checked 36 entries in 7295ms
+Kernel checked 46 entries in 9676ms
+Kernel checked 33 entries in 7437ms
+Kernel checked 22 entries in 4217ms
+Kernel checked 7 entries in 18743ms
+Kernel checked 2 entries in 5965ms
+checked 1078033 / 1114432 through Langlands.Correspondence.Laumon.StationaryPhaseTargetEquivariance
+begin 1078034-1078516 through Langlands.Correspondence.Laumon.StationaryPhaseNaturality
+Kernel checked 129 entries in 89781ms
+Kernel checked 71 entries in 14324ms
+Kernel checked 99 entries in 20052ms
+Kernel checked 119 entries in 21042ms
+Kernel checked 21 entries in 4689ms
+Kernel checked 15 entries in 5979ms
+Kernel checked 13 entries in 30920ms
+Kernel checked 10 entries in 72608ms
+Kernel checked 3 entries in 12370ms
+Kernel checked 2 entries in 11508ms
+checked 1078516 / 1114432 through Langlands.Correspondence.Laumon.StationaryPhaseNaturality
+begin 1078517-1078763 through Langlands.Correspondence.Laumon.StationaryPhaseSupport
+Kernel checked 70 entries in 3837ms
+Kernel checked 73 entries in 3409ms
+Kernel checked 33 entries in 4177ms
+Kernel checked 8 entries in 3287ms
+Kernel checked 3 entries in 5119ms
+checked 1078763 / 1114432 through Langlands.Correspondence.Laumon.StationaryPhaseSupport
+begin 1078764-1079287 through Langlands.Correspondence.Laumon.FourierFiniteNearbyStalk
+Kernel checked 127 entries in 3913ms
+Kernel checked 140 entries in 8176ms
+Kernel checked 116 entries in 18535ms
+Kernel checked 16 entries in 14607ms
+Kernel checked 29 entries in 9344ms
+Kernel checked 11 entries in 12769ms
+Kernel checked 3 entries in 27828ms
+checked 1079287 / 1114432 through Langlands.Correspondence.Laumon.FourierFiniteNearbyStalk
+begin 1079288-1079558 through Langlands.Correspondence.Laumon.InfiniteChartLisseReduction
+Kernel checked 92 entries in 33232ms
+Kernel checked 39 entries in 24415ms
+Kernel checked 44 entries in 22264ms
+Kernel checked 65 entries in 3702ms
+Kernel checked 13 entries in 8945ms
+Kernel checked 6 entries in 18047ms
+Kernel checked 3 entries in 12270ms
+checked 1079558 / 1114432 through Langlands.Correspondence.Laumon.InfiniteChartLisseReduction
+begin 1079559-1079780 through Langlands.Correspondence.Laumon.InfiniteChartLisseReductionProof
+Kernel checked 65 entries in 4697ms
+Kernel checked 10 entries in 4995ms
+Kernel checked 10 entries in 5067ms
+checked 1079780 / 1114432 through Langlands.Correspondence.Laumon.InfiniteChartLisseReductionProof
+begin 1079781-1080049 through Langlands.AlgebraicGeometry.ArtinSchreierInfinityCover
+Kernel checked 46 entries in 3444ms
+checked 1080049 / 1114432 through Langlands.AlgebraicGeometry.ArtinSchreierInfinityCover
+begin 1080050-1080306 through Langlands.Correspondence.Laumon.NearbyCyclesLocalAcyclicity
+Kernel checked 88 entries in 9319ms
+Kernel checked 47 entries in 6665ms
+Kernel checked 21 entries in 6172ms
+Kernel checked 27 entries in 3130ms
+checked 1080306 / 1114432 through Langlands.Correspondence.Laumon.NearbyCyclesLocalAcyclicity
+begin 1080307-1080528 through WeilConjectures.AlgebraicGeometry.CanonicalFiniteCoefficientTensor
+Kernel checked 53 entries in 39587ms
+Kernel checked 63 entries in 3031ms
+Kernel checked 10 entries in 11806ms
+Kernel checked 4 entries in 24033ms
+Kernel checked 1 entries in 6538ms
+checked 1080528 / 1114432 through WeilConjectures.AlgebraicGeometry.CanonicalFiniteCoefficientTensor
+begin 1080529-1080751 through WeilConjectures.AlgebraicGeometry.CondensedFourierKernelCoefficientComparison
+Kernel checked 3 entries in 4754ms
+checked 1080751 / 1114432 through WeilConjectures.AlgebraicGeometry.CondensedFourierKernelCoefficientComparison
+begin 1080752-1080987 through Langlands.AlgebraicGeometry.PointedStrictHenselization
+Kernel checked 62 entries in 8655ms
+Kernel checked 65 entries in 3118ms
+Kernel checked 62 entries in 18322ms
+Kernel checked 8 entries in 6525ms
+Kernel checked 2 entries in 3263ms
+checked 1080987 / 1114432 through Langlands.AlgebraicGeometry.PointedStrictHenselization
+begin 1080988-1081224 through Langlands.Correspondence.Laumon.NearbyCyclesLocalAcyclicityProof
+Kernel checked 82 entries in 32726ms
+Kernel checked 36 entries in 19414ms
+Kernel checked 23 entries in 23647ms
+Kernel checked 5 entries in 18190ms
+Kernel checked 2 entries in 19334ms
+Kernel checked 1 entries in 9120ms
+checked 1081224 / 1114432 through Langlands.Correspondence.Laumon.NearbyCyclesLocalAcyclicityProof
+begin 1081225-1081565 through Langlands.Correspondence.Laumon.VanishingCyclesFunctorialConeStatement
+Kernel checked 43 entries in 6960ms
+Kernel checked 21 entries in 28258ms
+Kernel checked 32 entries in 112136ms
+Kernel checked 21 entries in 153936ms
+Kernel checked 75 entries in 98124ms
+Kernel checked 79 entries in 46998ms
+Kernel checked 43 entries in 50865ms
+Kernel checked 15 entries in 7285ms
+Kernel checked 8 entries in 15227ms
+Kernel checked 3 entries in 3984ms
+checked 1081565 / 1114432 through Langlands.Correspondence.Laumon.VanishingCyclesFunctorialConeStatement
+begin 1081566-1081797 through Langlands.CategoryTheory.DerivedConeExchange
+Kernel checked 30 entries in 8326ms
+Kernel checked 26 entries in 6489ms
+Kernel checked 23 entries in 5152ms
+Kernel checked 11 entries in 3806ms
+Kernel checked 4 entries in 3413ms
+checked 1081797 / 1114432 through Langlands.CategoryTheory.DerivedConeExchange
+begin 1081798-1082277 through Langlands.Correspondence.Laumon.ChartConeActionLaws
+Kernel checked 94 entries in 14969ms
+Kernel checked 60 entries in 3171ms
+Kernel checked 55 entries in 7917ms
+Kernel checked 85 entries in 18269ms
+Kernel checked 88 entries in 26200ms
+Kernel checked 33 entries in 9489ms
+Kernel checked 17 entries in 10653ms
+Kernel checked 8 entries in 12558ms
+Kernel checked 3 entries in 7760ms
+Kernel checked 1 entries in 4341ms
+checked 1082277 / 1114432 through Langlands.Correspondence.Laumon.ChartConeActionLaws
+begin 1082278-1082522 through Langlands.Correspondence.Laumon.SpecializationConeExtendScalars
+Kernel checked 12 entries in 6666ms
+Kernel checked 4 entries in 4544ms
+Kernel checked 4 entries in 10476ms
+checked 1082522 / 1114432 through Langlands.Correspondence.Laumon.SpecializationConeExtendScalars
+begin 1082523-1082747 through Langlands.Correspondence.Laumon.SpecializationConeCoefficientPullback
+Kernel checked 49 entries in 13546ms
+Kernel checked 48 entries in 17663ms
+Kernel checked 17 entries in 10267ms
+Kernel checked 7 entries in 7533ms
+checked 1082747 / 1114432 through Langlands.Correspondence.Laumon.SpecializationConeCoefficientPullback
+begin 1082748-1082999 through Langlands.Correspondence.Laumon.PointStalkActionTransport
+Kernel checked 42 entries in 78739ms
+Kernel checked 21 entries in 4755ms
+Kernel checked 41 entries in 11811ms
+Kernel checked 10 entries in 19538ms
+Kernel checked 50 entries in 32225ms
+Kernel checked 40 entries in 12130ms
+Kernel checked 18 entries in 6340ms
+Kernel checked 7 entries in 3788ms
+Kernel checked 12 entries in 93512ms
+Kernel checked 2 entries in 17997ms
+Kernel checked 1 entries in 7891ms
+Kernel checked 1 entries in 50069ms
+checked 1082999 / 1114432 through Langlands.Correspondence.Laumon.PointStalkActionTransport
+begin 1083000-1083343 through Langlands.Correspondence.Laumon.LocalFourierStalkComparison
+Kernel checked 52 entries in 5097ms
+Kernel checked 55 entries in 8785ms
+Kernel checked 28 entries in 16281ms
+Kernel checked 49 entries in 8914ms
+Kernel checked 53 entries in 9985ms
+Kernel checked 17 entries in 6380ms
+Kernel checked 9 entries in 5161ms
+Kernel checked 3 entries in 3411ms
+Kernel checked 3 entries in 5870ms
+Kernel checked 1 entries in 28402ms
+checked 1083343 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierStalkComparison
+begin 1083344-1083601 through Langlands.Correspondence.Laumon.LocalFourierSpecialFibre
+Kernel checked 70 entries in 3828ms
+Kernel checked 38 entries in 3252ms
+Kernel checked 24 entries in 5370ms
+Kernel checked 2 entries in 3021ms
+checked 1083601 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierSpecialFibre
+begin 1083602-1083835 through Langlands.Correspondence.Laumon.LocalFourierInfinityZeroStalkComparison
+Kernel checked 87 entries in 3772ms
+Kernel checked 52 entries in 8692ms
+checked 1083835 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierInfinityZeroStalkComparison
+begin 1083836-1084074 through Langlands.Correspondence.Laumon.LocalFourierChartStalkTransfer
+Kernel checked 67 entries in 24524ms
+Kernel checked 65 entries in 30159ms
+Kernel checked 48 entries in 4620ms
+Kernel checked 42 entries in 19620ms
+Kernel checked 8 entries in 10454ms
+Kernel checked 5 entries in 17989ms
+Kernel checked 2 entries in 15707ms
+Kernel checked 1 entries in 13921ms
+checked 1084074 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierChartStalkTransfer
+begin 1084075-1084313 through Langlands.Correspondence.Laumon.NearbyGenericStalk
+Kernel checked 59 entries in 8047ms
+Kernel checked 57 entries in 10013ms
+Kernel checked 55 entries in 6701ms
+Kernel checked 29 entries in 5079ms
+Kernel checked 19 entries in 39393ms
+Kernel checked 6 entries in 3373ms
+Kernel checked 5 entries in 9006ms
+Kernel checked 3 entries in 4193ms
+Kernel checked 1 entries in 4130ms
+checked 1084313 / 1114432 through Langlands.Correspondence.Laumon.NearbyGenericStalk
+begin 1084314-1084561 through Langlands.Correspondence.Laumon.ArithmeticArtinSchreierVanishing
+checked 1084561 / 1114432 through Langlands.Correspondence.Laumon.ArithmeticArtinSchreierVanishing
+begin 1084562-1084815 through Langlands.Correspondence.Laumon.ArithmeticGaussLine
+Kernel checked 53 entries in 14921ms
+checked 1084815 / 1114432 through Langlands.Correspondence.Laumon.ArithmeticGaussLine
+begin 1084816-1085049 through Langlands.Correspondence.Laumon.ArithmeticKummerCoverCohomology
+Kernel checked 7 entries in 3571ms
+checked 1085049 / 1114432 through Langlands.Correspondence.Laumon.ArithmeticKummerCoverCohomology
+begin 1085050-1085329 through Langlands.Correspondence.Laumon.ArithmeticKummerFourierFormula
+Kernel checked 53 entries in 12599ms
+checked 1085329 / 1114432 through Langlands.Correspondence.Laumon.ArithmeticKummerFourierFormula
+begin 1085330-1085703 through Langlands.Correspondence.Laumon.KummerFourierEndRestriction
+checked 1085703 / 1114432 through Langlands.Correspondence.Laumon.KummerFourierEndRestriction
+begin 1085704-1085965 through Langlands.Correspondence.Laumon.LocalFourierKummerInfinityZero
+Kernel checked 29 entries in 3801ms
+Kernel checked 3 entries in 3346ms
+checked 1085965 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierKummerInfinityZero
+begin 1085966-1086228 through Langlands.Correspondence.Laumon.TraitSpecializationAdjunction
+Kernel checked 19 entries in 5441ms
+Kernel checked 13 entries in 8288ms
+Kernel checked 8 entries in 5426ms
+Kernel checked 7 entries in 4959ms
+Kernel checked 5 entries in 5227ms
+checked 1086228 / 1114432 through Langlands.Correspondence.Laumon.TraitSpecializationAdjunction
+begin 1086229-1086476 through Langlands.Correspondence.Laumon.SchemeSectionsTransport
+Kernel checked 55 entries in 24492ms
+Kernel checked 44 entries in 3254ms
+Kernel checked 37 entries in 7265ms
+Kernel checked 40 entries in 10303ms
+Kernel checked 21 entries in 3758ms
+Kernel checked 8 entries in 26559ms
+Kernel checked 3 entries in 13950ms
+Kernel checked 2 entries in 3803ms
+checked 1086476 / 1114432 through Langlands.Correspondence.Laumon.SchemeSectionsTransport
+begin 1086477-1086748 through Langlands.Correspondence.Laumon.InfiniteFourierGenericSectionsHom
+Kernel checked 55 entries in 32524ms
+Kernel checked 62 entries in 13042ms
+Kernel checked 64 entries in 5870ms
+Kernel checked 65 entries in 8328ms
+Kernel checked 9 entries in 3445ms
+Kernel checked 9 entries in 17859ms
+Kernel checked 4 entries in 6171ms
+Kernel checked 3 entries in 12721ms
+Kernel checked 1 entries in 4339ms
+checked 1086748 / 1114432 through Langlands.Correspondence.Laumon.InfiniteFourierGenericSectionsHom
+begin 1086749-1086969 through Langlands.Correspondence.Laumon.SepClosedSectionsHomology
+Kernel checked 75 entries in 3361ms
+Kernel checked 37 entries in 4284ms
+Kernel checked 6 entries in 3170ms
+checked 1086969 / 1114432 through Langlands.Correspondence.Laumon.SepClosedSectionsHomology
+begin 1086970-1087199 through Langlands.Correspondence.Laumon.InfiniteFourierGenericSectionsLinear
+Kernel checked 81 entries in 29554ms
+Kernel checked 30 entries in 15619ms
+Kernel checked 40 entries in 6270ms
+Kernel checked 39 entries in 3406ms
+Kernel checked 17 entries in 12675ms
+Kernel checked 5 entries in 4068ms
+Kernel checked 5 entries in 7143ms
+Kernel checked 4 entries in 5741ms
+checked 1087199 / 1114432 through Langlands.Correspondence.Laumon.InfiniteFourierGenericSectionsLinear
+begin 1087200-1087424 through Langlands.CategoryTheory.UnitEndRightAction
+Kernel checked 62 entries in 8634ms
+Kernel checked 12 entries in 23451ms
+Kernel checked 7 entries in 22825ms
+Kernel checked 6 entries in 70678ms
+Kernel checked 4 entries in 26226ms
+Kernel checked 2 entries in 3913ms
+checked 1087424 / 1114432 through Langlands.CategoryTheory.UnitEndRightAction
+begin 1087425-1087746 through Langlands.Correspondence.Laumon.LocalFourierFiniteTargetPhaseInputs
+Kernel checked 77 entries in 5641ms
+Kernel checked 13 entries in 3366ms
+Kernel checked 9 entries in 7376ms
+Kernel checked 5 entries in 13187ms
+checked 1087746 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierFiniteTargetPhaseInputs
+begin 1087747-1087989 through Langlands.Correspondence.Laumon.FiniteTargetOriginGenericSections
+Kernel checked 82 entries in 6495ms
+Kernel checked 14 entries in 27893ms
+Kernel checked 8 entries in 21011ms
+Kernel checked 6 entries in 56255ms
+Kernel checked 4 entries in 33856ms
+Kernel checked 2 entries in 5789ms
+checked 1087989 / 1114432 through Langlands.Correspondence.Laumon.FiniteTargetOriginGenericSections
+begin 1087990-1088379 through Langlands.Correspondence.Laumon.FourierEndZeroExtension
+Kernel checked 113 entries in 51931ms
+Kernel checked 54 entries in 25244ms
+Kernel checked 107 entries in 12640ms
+Kernel checked 89 entries in 14428ms
+Kernel checked 9 entries in 36823ms
+Kernel checked 4 entries in 17312ms
+Kernel checked 1 entries in 4202ms
+checked 1088379 / 1114432 through Langlands.Correspondence.Laumon.FourierEndZeroExtension
+begin 1088380-1088678 through Langlands.Correspondence.Laumon.ChartConeMapTriangle
+Kernel checked 56 entries in 11677ms
+Kernel checked 71 entries in 14081ms
+Kernel checked 63 entries in 17665ms
+Kernel checked 22 entries in 4720ms
+Kernel checked 12 entries in 3193ms
+Kernel checked 5 entries in 16563ms
+Kernel checked 3 entries in 5891ms
+checked 1088678 / 1114432 through Langlands.Correspondence.Laumon.ChartConeMapTriangle
+begin 1088679-1088974 through Langlands.Correspondence.Laumon.ChartVanishingShiftStatement
+Kernel checked 79 entries in 24410ms
+Kernel checked 72 entries in 23621ms
+Kernel checked 29 entries in 7952ms
+Kernel checked 16 entries in 5470ms
+Kernel checked 6 entries in 12606ms
+Kernel checked 5 entries in 17681ms
+checked 1088974 / 1114432 through Langlands.Correspondence.Laumon.ChartVanishingShiftStatement
+begin 1088975-1089689 through Langlands.Correspondence.Laumon.LocalFourierKernelIdentificationProof
+Kernel checked 224 entries in 5076ms
+Kernel checked 196 entries in 6367ms
+Kernel checked 38 entries in 3287ms
+Kernel checked 13 entries in 13742ms
+Kernel checked 5 entries in 5876ms
+checked 1089689 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierKernelIdentificationProof
+begin 1089690-1090279 through Langlands.Correspondence.Laumon.LocalFourierBaseChange
+Kernel checked 99 entries in 3518ms
+Kernel checked 133 entries in 5027ms
+Kernel checked 204 entries in 16129ms
+Kernel checked 24 entries in 3245ms
+Kernel checked 25 entries in 17108ms
+Kernel checked 6 entries in 4163ms
+Kernel checked 4 entries in 3269ms
+checked 1090279 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierBaseChange
+begin 1090280-1090541 through Langlands.Correspondence.Laumon.LocalFourierChartComparisonReduction
+Kernel checked 70 entries in 42731ms
+Kernel checked 50 entries in 10588ms
+Kernel checked 64 entries in 18864ms
+Kernel checked 15 entries in 4043ms
+Kernel checked 5 entries in 4004ms
+Kernel checked 6 entries in 22447ms
+Kernel checked 2 entries in 35979ms
+Kernel checked 2 entries in 44816ms
+Kernel checked 1 entries in 7570ms
+checked 1090541 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierChartComparisonReduction
+begin 1090542-1090765 through Langlands.Correspondence.Laumon.EndWildInertiaFinite
+Kernel checked 77 entries in 4589ms
+Kernel checked 27 entries in 3742ms
+Kernel checked 25 entries in 6611ms
+Kernel checked 23 entries in 7780ms
+Kernel checked 3 entries in 4099ms
+Kernel checked 2 entries in 32015ms
+Kernel checked 1 entries in 8681ms
+checked 1090765 / 1114432 through Langlands.Correspondence.Laumon.EndWildInertiaFinite
+begin 1090766-1090999 through Langlands.Geometry.FieldEtaleModuleSheaves
+checked 1090999 / 1114432 through Langlands.Geometry.FieldEtaleModuleSheaves
+begin 1091000-1091252 through WeilConjectures.AlgebraicGeometry.ArtinSchreierTrace.CondensedArtinSchreierTensorEigenmaps
+Kernel checked 71 entries in 3845ms
+Kernel checked 67 entries in 3530ms
+Kernel checked 31 entries in 21850ms
+Kernel checked 25 entries in 16141ms
+Kernel checked 19 entries in 4272ms
+checked 1091252 / 1114432 through WeilConjectures.AlgebraicGeometry.ArtinSchreierTrace.CondensedArtinSchreierTensorEigenmaps
+begin 1091253-1091532 through Langlands.Correspondence.Laumon.ArithmeticGaussProduct
+Kernel checked 52 entries in 9121ms
+Kernel checked 18 entries in 3077ms
+checked 1091532 / 1114432 through Langlands.Correspondence.Laumon.ArithmeticGaussProduct
+begin 1091533-1091755 through Langlands.Correspondence.Laumon.GeometricPointInvertible
+checked 1091755 / 1114432 through Langlands.Correspondence.Laumon.GeometricPointInvertible
+begin 1091756-1092006 through Langlands.Correspondence.Laumon.KummerGeometricPoint
+Kernel checked 8 entries in 5553ms
+checked 1092006 / 1114432 through Langlands.Correspondence.Laumon.KummerGeometricPoint
+begin 1092007-1092233 through Langlands.Correspondence.Laumon.TraitGenericFibreTameAction
+Kernel checked 45 entries in 3216ms
+Kernel checked 59 entries in 3410ms
+Kernel checked 13 entries in 4558ms
+Kernel checked 4 entries in 10437ms
+checked 1092233 / 1114432 through Langlands.Correspondence.Laumon.TraitGenericFibreTameAction
+begin 1092234-1092505 through Langlands.Correspondence.Laumon.LocalTameFourierBaseLineTensor
+Kernel checked 134 entries in 4940ms
+Kernel checked 55 entries in 3715ms
+Kernel checked 28 entries in 16020ms
+Kernel checked 14 entries in 17467ms
+Kernel checked 5 entries in 13707ms
+checked 1092505 / 1114432 through Langlands.Correspondence.Laumon.LocalTameFourierBaseLineTensor
+begin 1092506-1092760 through Langlands.Correspondence.Laumon.FourierFiniteCyclesReductionStatement
+Kernel checked 84 entries in 53079ms
+Kernel checked 54 entries in 21225ms
+Kernel checked 43 entries in 237918ms
+Kernel checked 28 entries in 5232ms
+Kernel checked 18 entries in 5314ms
+Kernel checked 12 entries in 6108ms
+Kernel checked 4 entries in 21211ms
+checked 1092760 / 1114432 through Langlands.Correspondence.Laumon.FourierFiniteCyclesReductionStatement
+begin 1092761-1092993 through Langlands.Correspondence.Laumon.FourierFiniteCyclesNaturality
+Kernel checked 71 entries in 19447ms
+Kernel checked 40 entries in 60703ms
+Kernel checked 63 entries in 29751ms
+Kernel checked 13 entries in 7865ms
+Kernel checked 3 entries in 3195ms
+Kernel checked 4 entries in 35182ms
+Kernel checked 3 entries in 25195ms
+Kernel checked 2 entries in 4891ms
+Kernel checked 2 entries in 13872ms
+checked 1092993 / 1114432 through Langlands.Correspondence.Laumon.FourierFiniteCyclesNaturality
+begin 1092994-1093214 through Langlands.Correspondence.Laumon.ChartConeGaloisAssembly
+Kernel checked 55 entries in 83972ms
+Kernel checked 19 entries in 27943ms
+Kernel checked 16 entries in 22066ms
+Kernel checked 44 entries in 28994ms
+Kernel checked 32 entries in 15153ms
+Kernel checked 20 entries in 14560ms
+Kernel checked 8 entries in 11801ms
+Kernel checked 9 entries in 16156ms
+Kernel checked 4 entries in 9392ms
+Kernel checked 2 entries in 6797ms
+checked 1093214 / 1114432 through Langlands.Correspondence.Laumon.ChartConeGaloisAssembly
+begin 1093215-1093533 through Langlands.Correspondence.Laumon.PerverseFiniteTraitSpecializationStatement
+Kernel checked 90 entries in 6387ms
+Kernel checked 76 entries in 11807ms
+Kernel checked 57 entries in 9236ms
+Kernel checked 71 entries in 8096ms
+Kernel checked 9 entries in 3541ms
+Kernel checked 3 entries in 7554ms
+Kernel checked 3 entries in 6411ms
+Kernel checked 1 entries in 4328ms
+checked 1093533 / 1114432 through Langlands.Correspondence.Laumon.PerverseFiniteTraitSpecializationStatement
+begin 1093534-1093764 through Langlands.Correspondence.Laumon.PerverseStrictTraitSectionsReduction
+Kernel checked 49 entries in 3830ms
+Kernel checked 75 entries in 14030ms
+Kernel checked 10 entries in 5663ms
+Kernel checked 5 entries in 6664ms
+Kernel checked 3 entries in 15472ms
+checked 1093764 / 1114432 through Langlands.Correspondence.Laumon.PerverseStrictTraitSectionsReduction
+begin 1093765-1093986 through Langlands.Correspondence.Laumon.ConstantFieldTransport
+checked 1093986 / 1114432 through Langlands.Correspondence.Laumon.ConstantFieldTransport
+begin 1093987-1094396 through Langlands.Correspondence.Laumon.PointStalkCoefficientChange
+Kernel checked 127 entries in 5690ms
+Kernel checked 51 entries in 3429ms
+Kernel checked 95 entries in 3307ms
+Kernel checked 33 entries in 7132ms
+Kernel checked 31 entries in 11358ms
+Kernel checked 3 entries in 7864ms
+Kernel checked 5 entries in 15793ms
+Kernel checked 3 entries in 7224ms
+checked 1094396 / 1114432 through Langlands.Correspondence.Laumon.PointStalkCoefficientChange
+begin 1094397-1095133 through Langlands.Correspondence.Laumon.IntegralNearbyStalk
+Kernel checked 111 entries in 8321ms
+Kernel checked 69 entries in 15555ms
+Kernel checked 187 entries in 10312ms
+Kernel checked 116 entries in 20237ms
+Kernel checked 78 entries in 30911ms
+Kernel checked 102 entries in 74435ms
+Kernel checked 55 entries in 20733ms
+Kernel checked 11 entries in 4480ms
+Kernel checked 3 entries in 10917ms
+Kernel checked 3 entries in 14017ms
+checked 1095133 / 1114432 through Langlands.Correspondence.Laumon.IntegralNearbyStalk
+begin 1095134-1095369 through Langlands.Correspondence.Laumon.VanishingInertiaAction
+Kernel checked 51 entries in 65567ms
+Kernel checked 30 entries in 8608ms
+Kernel checked 37 entries in 10757ms
+Kernel checked 36 entries in 13848ms
+Kernel checked 16 entries in 4977ms
+Kernel checked 3 entries in 14919ms
+Kernel checked 2 entries in 47741ms
+Kernel checked 1 entries in 8480ms
+Kernel checked 1 entries in 4460ms
+checked 1095369 / 1114432 through Langlands.Correspondence.Laumon.VanishingInertiaAction
+begin 1095370-1095608 through Langlands.Correspondence.Laumon.EndRingConstantExtension
+Kernel checked 73 entries in 7472ms
+Kernel checked 42 entries in 3821ms
+Kernel checked 33 entries in 4413ms
+Kernel checked 12 entries in 4309ms
+Kernel checked 7 entries in 5965ms
+checked 1095608 / 1114432 through Langlands.Correspondence.Laumon.EndRingConstantExtension
+begin 1095609-1095838 through Langlands.Correspondence.Laumon.LocalFourierKernelConstantExtension
+Kernel checked 54 entries in 4841ms
+Kernel checked 26 entries in 18732ms
+Kernel checked 20 entries in 3544ms
+Kernel checked 24 entries in 8200ms
+Kernel checked 19 entries in 3561ms
+checked 1095838 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierKernelConstantExtension
+begin 1095839-1096168 through Langlands.Correspondence.Laumon.EndConstantExtensionNearby
+Kernel checked 63 entries in 7618ms
+Kernel checked 47 entries in 3111ms
+Kernel checked 99 entries in 6085ms
+Kernel checked 62 entries in 7431ms
+Kernel checked 24 entries in 16909ms
+Kernel checked 23 entries in 30003ms
+Kernel checked 2 entries in 3092ms
+Kernel checked 5 entries in 16976ms
+Kernel checked 2 entries in 4005ms
+Kernel checked 1 entries in 3689ms
+checked 1096168 / 1114432 through Langlands.Correspondence.Laumon.EndConstantExtensionNearby
+begin 1096169-1096457 through Langlands.Correspondence.Laumon.VanishingCyclesProperExchangeCoefficientChange
+Kernel checked 98 entries in 9302ms
+Kernel checked 44 entries in 12737ms
+Kernel checked 40 entries in 3762ms
+Kernel checked 20 entries in 3029ms
+Kernel checked 38 entries in 23991ms
+Kernel checked 18 entries in 10895ms
+Kernel checked 19 entries in 7665ms
+Kernel checked 4 entries in 6859ms
+Kernel checked 6 entries in 21288ms
+checked 1096457 / 1114432 through Langlands.Correspondence.Laumon.VanishingCyclesProperExchangeCoefficientChange
+begin 1096458-1096924 through Langlands.Correspondence.Laumon.TameInfinityGenericComparison
+Kernel checked 92 entries in 44299ms
+Kernel checked 75 entries in 66470ms
+Kernel checked 83 entries in 9649ms
+Kernel checked 142 entries in 8175ms
+Kernel checked 36 entries in 19463ms
+Kernel checked 16 entries in 7240ms
+Kernel checked 4 entries in 9349ms
+Kernel checked 1 entries in 3335ms
+checked 1096924 / 1114432 through Langlands.Correspondence.Laumon.TameInfinityGenericComparison
+begin 1096925-1097182 through Langlands.Correspondence.Laumon.TameInfinitySourceInput
+Kernel checked 71 entries in 4132ms
+Kernel checked 47 entries in 4186ms
+Kernel checked 17 entries in 3010ms
+Kernel checked 9 entries in 3701ms
+checked 1097182 / 1114432 through Langlands.Correspondence.Laumon.TameInfinitySourceInput
+begin 1097183-1097503 through Langlands.Correspondence.Laumon.TameInfinityGeometricKernel
+Kernel checked 103 entries in 3802ms
+Kernel checked 3 entries in 3905ms
+checked 1097503 / 1114432 through Langlands.Correspondence.Laumon.TameInfinityGeometricKernel
+begin 1097504-1097827 through Langlands.Correspondence.Laumon.TameInfinitySourceReduction
+Kernel checked 70 entries in 4319ms
+Kernel checked 58 entries in 9281ms
+Kernel checked 116 entries in 15807ms
+Kernel checked 16 entries in 3709ms
+Kernel checked 6 entries in 4910ms
+Kernel checked 5 entries in 15200ms
+Kernel checked 4 entries in 4525ms
+checked 1097827 / 1114432 through Langlands.Correspondence.Laumon.TameInfinitySourceReduction
+begin 1097828-1098100 through Langlands.Correspondence.Laumon.TameInfinityIsolation
+Kernel checked 55 entries in 4683ms
+Kernel checked 51 entries in 5100ms
+Kernel checked 61 entries in 7118ms
+Kernel checked 54 entries in 9881ms
+Kernel checked 24 entries in 7764ms
+Kernel checked 19 entries in 6754ms
+Kernel checked 3 entries in 5100ms
+checked 1098100 / 1114432 through Langlands.Correspondence.Laumon.TameInfinityIsolation
+begin 1098101-1098612 through Langlands.Correspondence.Laumon.LocalFourierTrivialZeroInfinity
+Kernel checked 72 entries in 3321ms
+Kernel checked 20 entries in 16217ms
+Kernel checked 8 entries in 8148ms
+checked 1098612 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierTrivialZeroInfinity
+begin 1098613-1098832 through Langlands.Correspondence.Laumon.FourierConstantFiniteNearby
+Kernel checked 57 entries in 5163ms
+Kernel checked 53 entries in 3942ms
+Kernel checked 64 entries in 6242ms
+Kernel checked 9 entries in 4289ms
+Kernel checked 4 entries in 5058ms
+Kernel checked 3 entries in 4180ms
+checked 1098832 / 1114432 through Langlands.Correspondence.Laumon.FourierConstantFiniteNearby
+begin 1098833-1099073 through Langlands.Correspondence.Laumon.LocalFourierTrivialInfinityZero
+Kernel checked 69 entries in 5642ms
+Kernel checked 36 entries in 4767ms
+Kernel checked 63 entries in 7279ms
+Kernel checked 53 entries in 5291ms
+Kernel checked 14 entries in 5928ms
+Kernel checked 6 entries in 8246ms
+checked 1099073 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierTrivialInfinityZero
+begin 1099074-1099365 through Langlands.Correspondence.Laumon.LocalFourierKummerZeroInfinity
+Kernel checked 1 entries in 3057ms
+Kernel checked 1 entries in 3162ms
+checked 1099365 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierKummerZeroInfinity
+begin 1099366-1099603 through Langlands.CategoryTheory.DerivedConeTensor
+Kernel checked 113 entries in 39127ms
+Kernel checked 51 entries in 48577ms
+Kernel checked 30 entries in 6064ms
+Kernel checked 12 entries in 11195ms
+Kernel checked 8 entries in 51118ms
+Kernel checked 3 entries in 8252ms
+checked 1099603 / 1114432 through Langlands.CategoryTheory.DerivedConeTensor
+begin 1099604-1099947 through Langlands.Correspondence.Laumon.VanishingBaseLineTwist
+Kernel checked 118 entries in 14607ms
+Kernel checked 46 entries in 6712ms
+Kernel checked 23 entries in 6497ms
+Kernel checked 46 entries in 4960ms
+Kernel checked 45 entries in 7514ms
+Kernel checked 39 entries in 8900ms
+Kernel checked 16 entries in 3681ms
+Kernel checked 5 entries in 17311ms
+Kernel checked 1 entries in 9138ms
+checked 1099947 / 1114432 through Langlands.Correspondence.Laumon.VanishingBaseLineTwist
+begin 1099948-1100168 through Langlands.Correspondence.Laumon.VanishingBaseLineCoefficientTwist
+Kernel checked 129 entries in 3070ms
+Kernel checked 41 entries in 24681ms
+Kernel checked 16 entries in 18173ms
+Kernel checked 4 entries in 12314ms
+Kernel checked 1 entries in 28520ms
+Kernel checked 1 entries in 24798ms
+Kernel checked 1 entries in 21457ms
+Kernel checked 1 entries in 16727ms
+checked 1100168 / 1114432 through Langlands.Correspondence.Laumon.VanishingBaseLineCoefficientTwist
+begin 1100169-1100415 through Langlands.Correspondence.Laumon.LisseLineSepClosedPoint
+Kernel checked 114 entries in 11785ms
+Kernel checked 32 entries in 26922ms
+Kernel checked 51 entries in 3158ms
+Kernel checked 23 entries in 16078ms
+Kernel checked 9 entries in 17966ms
+Kernel checked 9 entries in 9336ms
+Kernel checked 4 entries in 15316ms
+Kernel checked 1 entries in 10450ms
+Kernel checked 1 entries in 13374ms
+checked 1100415 / 1114432 through Langlands.Correspondence.Laumon.LisseLineSepClosedPoint
+begin 1100416-1100636 through WeilConjectures.ZetaLinearAlgebra.Hankel
+Kernel checked 100 entries in 5837ms
+Kernel checked 13 entries in 3218ms
+Kernel checked 2 entries in 3196ms
+checked 1100636 / 1114432 through WeilConjectures.ZetaLinearAlgebra.Hankel
+begin 1100637-1100867 through Langlands.Correspondence.Laumon.AffineLineEulerPoincareReduction
+Kernel checked 134 entries in 4422ms
+Kernel checked 37 entries in 7147ms
+Kernel checked 18 entries in 11262ms
+checked 1100867 / 1114432 through Langlands.Correspondence.Laumon.AffineLineEulerPoincareReduction
+begin 1100868-1101090 through WeilConjectures.SixFunctors.ProEtale.Adic.IntegersSheafReduction
+checked 1101090 / 1114432 through WeilConjectures.SixFunctors.ProEtale.Adic.IntegersSheafReduction
+begin 1101091-1101318 through Langlands.Correspondence.Laumon.LisseLatticeReductionProof
+checked 1101318 / 1114432 through Langlands.Correspondence.Laumon.LisseLatticeReductionProof
+begin 1101319-1101555 through Langlands.GaloisCohomology.Global.EulerCharacteristic.Internal.Artin
+Kernel checked 11 entries in 20016ms
+checked 1101555 / 1114432 through Langlands.GaloisCohomology.Global.EulerCharacteristic.Internal.Artin
+begin 1101556-1101782 through Langlands.Correspondence.Laumon.TorsionCompactRestrictScalars
+Kernel checked 30 entries in 11830ms
+checked 1101782 / 1114432 through Langlands.Correspondence.Laumon.TorsionCompactRestrictScalars
+begin 1101783-1102021 through Langlands.Correspondence.Laumon.LisseTensorPowerDescent
+checked 1102021 / 1114432 through Langlands.Correspondence.Laumon.LisseTensorPowerDescent
+begin 1102022-1102255 through Langlands.Correspondence.Laumon.FourierStalkEulerProof
+checked 1102255 / 1114432 through Langlands.Correspondence.Laumon.FourierStalkEulerProof
+begin 1102256-1102543 through Langlands.LocalFactor.Ramification.HasseArf.Congruence
+checked 1102543 / 1114432 through Langlands.LocalFactor.Ramification.HasseArf.Congruence
+begin 1102544-1102786 through Langlands.Correspondence.Laumon.CohomologySheafTensorFlat
+checked 1102786 / 1114432 through Langlands.Correspondence.Laumon.CohomologySheafTensorFlat
+begin 1102787-1103052 through Langlands.Correspondence.Laumon.WeilRealizationPullback
+checked 1103052 / 1114432 through Langlands.Correspondence.Laumon.WeilRealizationPullback
+begin 1103053-1103275 through Langlands.Correspondence.Laumon.InfinityFunctionField
+checked 1103275 / 1114432 through Langlands.Correspondence.Laumon.InfinityFunctionField
+begin 1103276-1103498 through Langlands.AlgebraicGeometry.CondensedLatticeDescent
+Kernel checked 107 entries in 6788ms
+checked 1103498 / 1114432 through Langlands.AlgebraicGeometry.CondensedLatticeDescent
+begin 1103499-1103721 through Langlands.AlgebraicGeometry.ProEtaleModuleCoverSections
+checked 1103721 / 1114432 through Langlands.AlgebraicGeometry.ProEtaleModuleCoverSections
+begin 1103722-1103980 through Langlands.Correspondence.Laumon.IntegralLatticeDerived
+Kernel checked 5 entries in 22175ms
+checked 1103980 / 1114432 through Langlands.Correspondence.Laumon.IntegralLatticeDerived
+begin 1103981-1104305 through Langlands.Correspondence.Laumon.IntegralModelPullback
+Kernel checked 69 entries in 12554ms
+Kernel checked 72 entries in 31970ms
+Kernel checked 83 entries in 30643ms
+Kernel checked 11 entries in 7682ms
+Kernel checked 4 entries in 68140ms
+Kernel checked 4 entries in 4610ms
+checked 1104305 / 1114432 through Langlands.Correspondence.Laumon.IntegralModelPullback
+begin 1104306-1104559 through Langlands.Correspondence.Laumon.IntegralPointResidueComparison
+Kernel checked 26 entries in 3018ms
+Kernel checked 3 entries in 3140ms
+checked 1104559 / 1114432 through Langlands.Correspondence.Laumon.IntegralPointResidueComparison
+begin 1104560-1104804 through Langlands.Correspondence.Laumon.IntegralCompactResidueComparison
+Kernel checked 3 entries in 3950ms
+checked 1104804 / 1114432 through Langlands.Correspondence.Laumon.IntegralCompactResidueComparison
+begin 1104805-1105276 through Langlands.Correspondence.Laumon.GeometricCompactResidueModel
+Kernel checked 206 entries in 39777ms
+Kernel checked 177 entries in 11248ms
+Kernel checked 43 entries in 42220ms
+Kernel checked 22 entries in 75719ms
+Kernel checked 9 entries in 15941ms
+Kernel checked 3 entries in 19697ms
+Kernel checked 3 entries in 3287ms
+Kernel checked 2 entries in 67342ms
+Kernel checked 2 entries in 3979ms
+Kernel checked 1 entries in 3178ms
+checked 1105276 / 1114432 through Langlands.Correspondence.Laumon.GeometricCompactResidueModel
+begin 1105277-1105505 through Langlands.Correspondence.Laumon.TorsionFinitePushforwardReduction
+Kernel checked 18 entries in 3865ms
+Kernel checked 7 entries in 4619ms
+Kernel checked 2 entries in 7142ms
+checked 1105505 / 1114432 through Langlands.Correspondence.Laumon.TorsionFinitePushforwardReduction
+begin 1105506-1105730 through Langlands.Correspondence.Laumon.CoverCompletionField
+Kernel checked 71 entries in 12935ms
+checked 1105730 / 1114432 through Langlands.Correspondence.Laumon.CoverCompletionField
+begin 1105731-1105965 through Langlands.Correspondence.Laumon.CardinalSwanInduction
+checked 1105965 / 1114432 through Langlands.Correspondence.Laumon.CardinalSwanInduction
+begin 1105966-1106191 through Langlands.Correspondence.Laumon.CoverCompletionUpperRamificationProof
+checked 1106191 / 1114432 through Langlands.Correspondence.Laumon.CoverCompletionUpperRamificationProof
+begin 1106192-1106458 through Langlands.Correspondence.Laumon.LocalFourierExchangedDoubleTransformReduction
+Kernel checked 120 entries in 4037ms
+Kernel checked 43 entries in 63909ms
+Kernel checked 27 entries in 7772ms
+Kernel checked 26 entries in 3929ms
+checked 1106458 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierExchangedDoubleTransformReduction
+begin 1106459-1106716 through Langlands.Correspondence.Laumon.LocalFourierZeroInfinityGlobalReduction
+Kernel checked 7 entries in 4516ms
+checked 1106716 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierZeroInfinityGlobalReduction
+begin 1106717-1106948 through Langlands.Correspondence.Laumon.InversionTargetEndRestriction
+Kernel checked 101 entries in 15009ms
+Kernel checked 42 entries in 8454ms
+Kernel checked 28 entries in 8800ms
+checked 1106948 / 1114432 through Langlands.Correspondence.Laumon.InversionTargetEndRestriction
+begin 1106949-1107372 through Langlands.Correspondence.Laumon.TraitGenericFibreNaturality
+Kernel checked 97 entries in 6760ms
+Kernel checked 63 entries in 3087ms
+Kernel checked 137 entries in 11882ms
+Kernel checked 14 entries in 32737ms
+Kernel checked 3 entries in 12627ms
+Kernel checked 1 entries in 4047ms
+checked 1107372 / 1114432 through Langlands.Correspondence.Laumon.TraitGenericFibreNaturality
+begin 1107373-1107683 through Langlands.Correspondence.Laumon.LocalFourierFiniteTargetPhaseReduction
+Kernel checked 88 entries in 26813ms
+Kernel checked 58 entries in 17174ms
+Kernel checked 62 entries in 4017ms
+Kernel checked 61 entries in 4340ms
+Kernel checked 8 entries in 14657ms
+Kernel checked 21 entries in 26543ms
+Kernel checked 6 entries in 9467ms
+Kernel checked 3 entries in 6136ms
+Kernel checked 3 entries in 34968ms
+Kernel checked 1 entries in 18447ms
+checked 1107683 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierFiniteTargetPhaseReduction
+begin 1107684-1107948 through Langlands.Correspondence.Laumon.TraitSpecializationCounitQuotient
+Kernel checked 5 entries in 5036ms
+Kernel checked 3 entries in 3934ms
+Kernel checked 3 entries in 3576ms
+Kernel checked 1 entries in 3795ms
+checked 1107948 / 1114432 through Langlands.Correspondence.Laumon.TraitSpecializationCounitQuotient
+begin 1107949-1108288 through Langlands.Correspondence.Laumon.FourierOriginTraitStalk
+Kernel checked 66 entries in 5434ms
+Kernel checked 66 entries in 3214ms
+Kernel checked 39 entries in 5001ms
+Kernel checked 7 entries in 5404ms
+Kernel checked 5 entries in 9468ms
+Kernel checked 12 entries in 22016ms
+Kernel checked 8 entries in 34445ms
+Kernel checked 4 entries in 22543ms
+Kernel checked 1 entries in 4456ms
+checked 1108288 / 1114432 through Langlands.Correspondence.Laumon.FourierOriginTraitStalk
+begin 1108289-1108519 through Langlands.Correspondence.Laumon.OriginSpecializationLisseLift
+Kernel checked 69 entries in 3204ms
+checked 1108519 / 1114432 through Langlands.Correspondence.Laumon.OriginSpecializationLisseLift
+begin 1108520-1108774 through Langlands.Correspondence.Laumon.CurvePerverseOriginSpecializationMonoProof
+Kernel checked 47 entries in 4753ms
+Kernel checked 8 entries in 39584ms
+Kernel checked 3 entries in 8118ms
+Kernel checked 2 entries in 3583ms
+checked 1108774 / 1114432 through Langlands.Correspondence.Laumon.CurvePerverseOriginSpecializationMonoProof
+begin 1108775-1109005 through Langlands.Correspondence.Laumon.CondensedGeometricFiberDerivedUnit
+Kernel checked 88 entries in 34170ms
+Kernel checked 54 entries in 10537ms
+Kernel checked 42 entries in 8487ms
+Kernel checked 4 entries in 25581ms
+Kernel checked 3 entries in 20564ms
+Kernel checked 1 entries in 10139ms
+Kernel checked 1 entries in 11065ms
+Kernel checked 1 entries in 8469ms
+checked 1109005 / 1114432 through Langlands.Correspondence.Laumon.CondensedGeometricFiberDerivedUnit
+begin 1109006-1109229 through Langlands.CategoryTheory.IsoAlgebraFrobeniusSequenceLift
+checked 1109229 / 1114432 through Langlands.CategoryTheory.IsoAlgebraFrobeniusSequenceLift
+begin 1109230-1109482 through WeilConjectures.WeilSheaf.CondensedModelFiniteLevelColimit
+Kernel checked 43 entries in 3820ms
+Kernel checked 8 entries in 37692ms
+Kernel checked 5 entries in 4222ms
+Kernel checked 12 entries in 4305ms
+checked 1109482 / 1114432 through WeilConjectures.WeilSheaf.CondensedModelFiniteLevelColimit
+begin 1109483-1109739 through Langlands.Correspondence.Laumon.LaurentSeriesReflection
+checked 1109739 / 1114432 through Langlands.Correspondence.Laumon.LaurentSeriesReflection
+begin 1109740-1109967 through Langlands.Correspondence.Laumon.LadicFourierLisseFunctor
+Kernel checked 23 entries in 3014ms
+checked 1109967 / 1114432 through Langlands.Correspondence.Laumon.LadicFourierLisseFunctor
+begin 1109968-1110195 through Langlands.Correspondence.Laumon.LocalFourierInputTwist
+Kernel checked 13 entries in 3135ms
+checked 1110195 / 1114432 through Langlands.Correspondence.Laumon.LocalFourierInputTwist
+begin 1110196-1110423 through FontaineWintenberger.APF.Index
+Kernel checked 13 entries in 3173ms
+Kernel checked 7 entries in 5136ms
+checked 1110423 / 1114432 through FontaineWintenberger.APF.Index
+begin 1110424-1110656 through FontaineWintenberger.Ramification.Lower.SpectralMaps
+Kernel checked 32 entries in 5303ms
+Kernel checked 5 entries in 4482ms
+checked 1110656 / 1114432 through FontaineWintenberger.Ramification.Lower.SpectralMaps
+begin 1110657-1110906 through FontaineWintenberger.Mathlib.FieldTheory.FiniteIntermediateField
+checked 1110906 / 1114432 through FontaineWintenberger.Mathlib.FieldTheory.FiniteIntermediateField
+begin 1110907-1111200 through FontaineWintenberger.Ramification.Embedding.Basic
+checked 1111200 / 1114432 through FontaineWintenberger.Ramification.Embedding.Basic
+begin 1111201-1111439 through FontaineWintenberger.FieldOfNorms.Estimates.NormContinuity
+Kernel checked 53 entries in 105195ms
+Kernel checked 13 entries in 16853ms
+checked 1111439 / 1114432 through FontaineWintenberger.FieldOfNorms.Estimates.NormContinuity
+begin 1111440-1111684 through FontaineWintenberger.FieldOfNorms.Layers.NormPairs
+Kernel checked 44 entries in 13612ms
+Kernel checked 7 entries in 16250ms
+Kernel checked 4 entries in 18561ms
+checked 1111684 / 1114432 through FontaineWintenberger.FieldOfNorms.Layers.NormPairs
+begin 1111685-1111916 through FontaineWintenberger.FieldOfNorms.Structure.Uniformizer
+checked 1111916 / 1114432 through FontaineWintenberger.FieldOfNorms.Structure.Uniformizer
+begin 1111917-1112194 through FontaineWintenberger.FieldOfNorms.Structure.ResidueEmbedding
+checked 1112194 / 1114432 through FontaineWintenberger.FieldOfNorms.Structure.ResidueEmbedding
+begin 1112195-1112469 through FontaineWintenberger.FieldOfNorms.Relative.Defs
+Kernel checked 38 entries in 3325ms
+checked 1112469 / 1114432 through FontaineWintenberger.FieldOfNorms.Relative.Defs
+begin 1112470-1112698 through FontaineWintenberger.FieldOfNorms.Relative.ApproximateRoots
+Kernel checked 59 entries in 4643ms
+checked 1112698 / 1114432 through FontaineWintenberger.FieldOfNorms.Relative.ApproximateRoots
+begin 1112699-1112955 through FontaineWintenberger.LocalField.Laurent.Coordinates
+checked 1112955 / 1114432 through FontaineWintenberger.LocalField.Laurent.Coordinates
+begin 1112956-1113210 through Langlands.LocalFactor.Ramification.Wintenberger.KummerTower
+checked 1113210 / 1114432 through Langlands.LocalFactor.Ramification.Wintenberger.KummerTower
+begin 1113211-1113450 through Langlands.Correspondence.HenniartLaumonDeligneFromFourier
+Kernel checked 7 entries in 5127ms
+Kernel checked 3 entries in 4788ms
+checked 1113450 / 1114432 through Langlands.Correspondence.HenniartLaumonDeligneFromFourier
+begin 1113451-1113674 through Langlands.Correspondence.HenniartWeilTameAveragingFromOrbitFormulasProof
+checked 1113674 / 1114432 through Langlands.Correspondence.HenniartWeilTameAveragingFromOrbitFormulasProof
+begin 1113675-1113895 through Langlands.Correspondence.HenniartUnramified.Torsion
+checked 1113895 / 1114432 through Langlands.Correspondence.HenniartUnramified.Torsion
+begin 1113896-1114135 through Langlands.Correspondence.HenniartWeilRankOneCountProof
+Kernel checked 10 entries in 23835ms
+checked 1114135 / 1114432 through Langlands.Correspondence.HenniartWeilRankOneCountProof
+begin 1114136-1114355 through Langlands.ClassFieldTheory.Local.GradeCoinvariants
+checked 1114355 / 1114432 through Langlands.ClassFieldTheory.Local.GradeCoinvariants
+begin 1114356-1114432 through Langlands.Correspondence.FullCorrespondenceProof
+Kernel checked 12 entries in 3476ms
+checked 1114432 / 1114432 through Langlands.Correspondence.FullCorrespondenceProof
+Restored and compared 919228 original theorem records
+PASS: Langlands.Correspondence.fullCorrespondenceStatement, 1114432 declarations, axioms [Quot.sound, Classical.choice, propext]
+Tue Dec 29 06:33:27 AM UTC 2026

@@ -13,7 +13,7 @@ A source extraction of the statement and proof in [Langlands Library](https://gi
 | [LLCGLDirect.lean](LLCGLDirect.lean) · [LLCGLFormulation.lean](LLCGLFormulation.lean) · [LLCGLCheck.lean](LLCGLCheck.lean) | Read the five conditions for automorphic inputs, the equivalence with the original formulation and its application to the proof. |
 | [Verification record](VERIFICATION.md) | Check the exact scope of source builds, kernel replays, transitive axioms and upstream placeholders. |
 
-The [replay notes](REPLAY.md) document the Artin–Schreier comparison, the use of proof opacity and the recovery of the already checked prefix.
+**Kernel verification passed on 29 December 2026 UTC.** Lean accepted [the named theorem](audit/full-replay.log) after a split replay from an empty environment. The recovered 1,059,478 declarations and 54,954 further checks cover [all 1,114,432 reachable declarations](audit/coverage.json) exactly once. The only axioms are `propext`, `Classical.choice` and `Quot.sound`. The [replay notes](REPLAY.md) explain how the state was recovered and how theorem bodies were checked. Source compilation was incremental. The published verifier can rerun the entire check from empty without any recovery files.
 
 ## Contents
 
@@ -22,6 +22,8 @@ The source tree is cut at **module boundaries**. All 51,215 selected library mod
 The [module graph](audit/module-graph.tsv) records each module, which part first needs it, the source path, SHA-256 and direct imports. The [proof closure](audit/proof.txt) includes the [statement closure](audit/statement.txt). The [declaration inventories](audit/usage.json) are finer. Some imported declarations play no role in the result. In particular, 14 upstream Weil declarations using `sorryAx` are **outside the theorem's transitive dependencies**. See [the exact list](audit/outside-proof.tsv).
 
 ## Reproduction
+
+To check the archived inventory, run `python3 scripts/check_coverage.py`. It verifies the recorded sets, batch boundaries and final identities. A new kernel run uses the following procedure.
 
 Use a Linux filesystem with long path support, the [pinned Lean toolchain](lean-toolchain), Git, Bash and Python 3.10 or newer. A cold build is large. The first command verifies source integrity and derives the import closure with Lean. The second builds the consumer from the locked project, prints its axioms and replays the four named modules. The last command rebuilds the declaration lists, compares them to the recorded results and runs the empty-environment replay.
 

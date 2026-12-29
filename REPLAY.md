@@ -1,5 +1,11 @@
 # Resuming the LLC kernel check
 
+## Final result
+
+**Passed.** On 29 December 2026 UTC, [the continuation](audit/full-replay.log) reached the original closed theorem `Langlands.Correspondence.fullCorrespondenceStatement` of type `Langlands.Correspondence.FullCorrespondenceStatement`. The checker restored and compared all 919,228 original theorem records. It reported the same three axioms as the independent dependency traversal. A separate process read [all 195 files](audit/output-comparison.log) from the continuation and matched all 54,954 records to the event log and another import of the frozen proof.
+
+The [coverage record](audit/coverage.json) gives the counts, hashes and milestone positions. Among the checks after recovery, `translation_eq` was number 2,799 and `condensedArtinSchreierTranslation_algebra` was number 2,886. The last record, number 54,954, was the LLC theorem. The [row list](audit/replay-tail.txt.gz) contains the positions in the [declaration inventory](audit/proof-declarations.tsv.gz) in acceptance order, numbered from one after the header. The recorded prefix hash was calculated from the recovered set itself. The [offline check](scripts/check_coverage.py) reconstructs that set independently as the complement of the row list and checks its hash. It also checks every batch interval, the three milestones, the axiom list and the exclusion of all 14 upstream placeholder declarations.
+
 ## Why one theorem stalled
 
 The first long run after correcting the [module ordering problem](VERIFICATION.md#a-replay-ordering-issue) reported [1,059,277 declarations](audit/replay-prefix.log). Its last module name was the end of the preceding group. The live Lean type checker was inside the proof of [the private theorem `AlgebraicGeometry.ProEtale.translation_eq`](external/weil-conjectures/WeilConjectures/AlgebraicGeometry/CondensedArtinSchreierTranslationAlgebra.lean#L56). The theorem identifies two presentations of a deck translation on the pushforward along the Artin–Schreier map. Its proof compares functorial identifications and transport across equalities.
