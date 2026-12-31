@@ -33,4 +33,10 @@ LEAN_NUM_THREADS=2 bash scripts/check.sh
 REPLAY_ALL=1 bash scripts/trace.sh
 ```
 
-For a first look one can instead run `lake exe cache get` and `lake build LLCGLDirect`. This comparison uses just the 184 library modules of the proposition and two small audit modules. To read the proposition in isolation, build `Langlands.Correspondence.FullSpecification`. Do not use `lake update` to change the recorded versions. The original [license and attribution material](licenses) is preserved, as is the [Weil license](external/weil-conjectures/LICENSE). The extraction makes no new licensing claim over the upstream works.
+For a first look one can instead run `lake exe cache get` and `lake build LLCGLDirect`. This comparison uses just the 184 library modules of the proposition and two small audit modules. To read the proposition in isolation, build `Langlands.Correspondence.FullSpecification`. Do not use `lake update` to change the recorded versions.
+
+## License
+
+Original code, proofs and documentation in this repository are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Section 2 excludes Anthropic and the other parties defined there.
+
+This grant covers only rights held by the licensor. Third-party material, including portions of files under `Langlands/`, remains subject to its original terms. See the [licenses and attribution notices](licenses/), the [Weil Conjectures license](external/weil-conjectures/LICENSE) and the [source note for material published without a license](licenses/RiemannHypothesis/SOURCE.md).
